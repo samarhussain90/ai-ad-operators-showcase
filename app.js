@@ -25,7 +25,7 @@ const categories = ['All 11','Research & Cloner Spine','Mastered AI Ad Studios',
 const featureList = [
   ['09','Shady Rays PDP → Solis clone','Funnel cloner'],['06','MAGI-2 1080p · lip-sync 9/10','AI UGC studio'],
   ['05','14.7 s → 8.7 s retention cut','Reel finisher'],['08','Packshot → 2 campaign heroes','Photoshoot studio'],
-  ['04','Melted shades vs Solis','Talking objects'],['07','Left on the Dock · Suno master','Singing drama V4'],
+  ['04','Melted shades vs Solis','Talking objects'],['07','Left on the Dock · 15s drama MP4','Singing drama V4'],
   ['18','Hooks That BANG','DR scripts'],['13','3:2:2 Broad DCT + Champions','Media buying']
 ];
 const heroProofs = [

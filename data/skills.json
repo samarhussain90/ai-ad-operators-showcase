@@ -702,8 +702,8 @@
   {
    "id": "07",
    "name": "Animation Drama Studio V4 · Left on the Dock",
-   "summary": "The V4 studio wrote the 8-beat \"Left on the Dock\" singing drama. The live Suno master track and the Nano Banana Pro cast sheet are done, and the video animation is still rendering.",
-   "qa": "TRACK + CAST LIVE · Video animation render completing — Suno master track & Before cast sheet live. MusicAPI Sonic take 1 was picked for the earliest vocal (0.40 s, 92% lyric match) and fitted to 15.0 s. No video is shown until the real render lands.",
+   "summary": "The V4 studio wrote the 8-beat \"Left on the Dock\" singing drama and rendered it live: a finished 15-second 1080×1920 Animation Drama MP4 with the Suno vocal burned in sync as karaoke captions, plus the Marisol cast sheet and three proof frames.",
+   "qa": "LIVE VERIFIED · 15.0s 1080×1920 30fps master at −14.1 LUFS · 6/6 karaoke probes in sync (19.7 ms median, 36.0 ms max drift) · Suno + Scribe + Nano Banana Pro + Seedance 2.5",
    "before": [
     {
      "type": "image",
@@ -751,10 +751,32 @@
    ],
    "output": [
     {
+     "type": "video",
+     "title": "AFTER · \"Left on the Dock\" Animation Drama V4 master (15 s)",
+     "src": "media/skill-07/after-left-on-the-dock-master.mp4",
+     "poster": "media/skill-07/payoff.png",
+     "body": "15.0 s · 1080×1920 · 30 fps · h264 + AAC 48 kHz · −14.1 LUFS · karaoke captions 6/6 in sync (19.7 ms median, 36.0 ms max drift) · 4 Seedance 2.5 clips, 0 black or frozen frames."
+    },
+    {
+     "type": "image",
+     "title": "Proof frame 1 · opening hook (1.5 s)",
+     "src": "media/skill-07/poster.png"
+    },
+    {
+     "type": "image",
+     "title": "Proof frame 2 · midpoint (7.9 s)",
+     "src": "media/skill-07/midpoint.png"
+    },
+    {
+     "type": "image",
+     "title": "Proof frame 3 · payoff (13.0 s)",
+     "src": "media/skill-07/payoff.png"
+    },
+    {
      "type": "audio",
      "title": "AFTER · \"Left on the Dock\" Suno vocal master · 15 s fit",
      "src": "media/skill-07/left-on-the-dock-suno-15s.mp3",
-     "body": "Video animation render completing — Suno master track & Before cast sheet live."
+     "body": "The live MusicAPI Suno sonic-v6 vocal (take 1, first vocal at 0.40 s, 92% lyric match) fitted to 15.0 s and mixed into the master above."
     },
     {
      "type": "audio",
@@ -773,7 +795,7 @@
    "categories": [
     "Mastered AI Ad Studios"
    ],
-   "status": "TRACK + CAST LIVE",
+   "status": "LIVE VERIFIED",
    "lane": "Mastered AI Ad Studios"
   },
   {
