@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: ai-ad-operators-showcase
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: "camera=(), microphone=(), geolocation=()"
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; img-src 'self' data:; media-src 'self' data:; script-src 'self' 'sha256-+S0pqFVBFHVT4Czv7YVjgb7bX+vQhnWZXMYezwxSuq8=' 'sha256-EP6CuZn8q2YgPr7fyBMYMqysgdWewPe8NPLjyjDpwtE=' 'sha256-FSaQjeypIDmuasnKsc5SoffJPNjaDwSulgAI28LQI7U=' 'sha256-gGR4J1E6lr3oV3f70tgFYS04OL3CLzWwDG89JDCEz5U=' 'sha256-ogaqi8mzun4/1c7wQtWgnKzeAkfBYNGilozBvpgI7gg=' 'sha256-zYcKdDgBSfn5MuHYy4MmdT8vIiV2MRIXTNHYNcfiNW4='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"

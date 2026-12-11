@@ -1,0 +1,79 @@
+{
+  "threshold": 0.88,
+  "checked": 9,
+  "verified": 9,
+  "results": [
+    {
+      "location": "voc_research.verbatim_quotes[0]",
+      "quote_id": "gn_001",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-007#r0001",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[1]",
+      "quote_id": "gn_002",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-007#r0002",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[2]",
+      "quote_id": "gn_003",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-010#r0001",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[3]",
+      "quote_id": "gn_004",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-010#r0002",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[4]",
+      "quote_id": "gn_005",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-002#r0001",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[5]",
+      "quote_id": "gn_006",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-002#r0002",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[6]",
+      "quote_id": "gn_007",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-011#r0001",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[7]",
+      "quote_id": "gn_008",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-013#r0001",
+      "reason": ""
+    },
+    {
+      "location": "voc_research.verbatim_quotes[8]",
+      "quote_id": "gn_009",
+      "status": "verified",
+      "ratio": 1.0,
+      "matched_record": "E-012#r0001",
+      "reason": ""
+    }
+  ]
+}

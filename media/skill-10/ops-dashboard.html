@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Ops and Cost Dashboard — Northline Media</title>
+<style>
+:root { color-scheme: dark; }
+body { margin: 0; font: 15px/1.45 "IBM Plex Sans", "Segoe UI", sans-serif; background: #0c1218; color: #e7ecf3; }
+header, main { padding: 20px 24px; }
+header { background: #15202b; border-bottom: 1px solid #243444; }
+h1 { margin: 0 0 6px; font-size: 1.45rem; }
+h2 { margin: 0 0 10px; font-size: 1.05rem; }
+.meta { color: #9fb0c3; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 14px; }
+.card { background: #101820; border: 1px solid #243444; padding: 10px 12px; }
+.card span { display: block; color: #9fb0c3; font-size: 12px; }
+.card strong { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+section { margin: 18px 0 26px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #243444; vertical-align: top; }
+th { color: #9fb0c3; font-weight: 600; }
+.alert { color: #ffb020; }
+.ok { color: #3ddc97; }
+button, input { background: #101820; color: #e7ecf3; border: 1px solid #3c5168; padding: 6px 10px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+#burn-chart { width: 100%; max-width: 760px; height: auto; background: #101820; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 8px 0 14px; }
+.tile { background: #101820; border: 1px solid #243444; padding: 10px 12px; }
+.tile strong, .tile span { display: block; }
+.tile span { color: #9fb0c3; }
+.bar { cursor: pointer; }
+.bar:focus { outline: 2px solid #ffb020; }
+tr[hidden] { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Agent Ops and Cost Dashboard</h1>
+  <p class="meta">Northline Media · America/Chicago · model and API spend, not live media budgets · offline · generated 2026-12-11T14:10:00Z</p>
+  <div class="cards">
+    <div class="card"><span>Today (2026-12-11)</span><strong>4.640000</strong></div>
+    <div class="card"><span>Remaining vs daily cap</span><strong>0.360000</strong></div>
+    <div class="card"><span>Daily cap</span><strong>5.000000</strong></div>
+    <div class="card"><span>Window model spend</span><strong>4.640000</strong></div>
+    <div class="card"><span>Simulated / API</span><strong>4.640000 / 0.000000</strong></div>
+    <div class="card"><span>Tokens in / out</span><strong>1740 / 520</strong></div>
+    <div class="card"><span>Last backup</span><strong>No verified backup yet</strong></div>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Alerts</h2>
+    <ul id="alert-list"><li class="alert" data-kind="cap_stop">Cost cap stopped solis-creative-watchdog on 2026-12-11 (max_run_usd) before spend 5.500000 USD.</li><li class="alert" data-kind="cap_stop">Cost cap stopped solis-creative-watchdog on 2026-12-11 (max_daily_usd) before spend 0.900000 USD.</li><li class="alert" data-kind="cap_stop">Cost cap stopped solis-creative-watchdog on 2026-12-11 (max_daily_usd) before spend 0.900000 USD.</li></ul>
+  </section>
+  <section>
+    <h2>Daily spend burn</h2>
+    <div class="toolbar">
+      <button type="button" id="filter-all" data-filter="all">All runs</button>
+      <button type="button" id="filter-alerts" data-filter="alerts">Alerts</button>
+      <button type="button" id="filter-human" data-filter="human">Needs human</button>
+      <button type="button" id="reset-filters">Reset</button>
+      <input id="job-search" type="search" placeholder="Filter jobs" aria-label="Filter jobs">
+    </div>
+    <svg id="burn-chart" viewBox="0 0 720 250" role="img" aria-label="Daily model spend"><rect width="100%" height="100%" fill="#101820"></rect><line x1="52" y1="28.0" x2="708" y2="28.0" stroke="#ffb020" stroke-dasharray="4 4"></line><text x="52" y="24.0" fill="#ffb020" font-size="11">daily cap 5.000000</text><rect class="bar" tabindex="0" data-date="2026-12-11" x="52.0" y="40.38" width="648.00" height="159.62" fill="#3ddc97"><title>2026-12-11 4.640000 USD</title></rect><text x="52.00" y="228" fill="#9fb0c3" font-size="11">12-11</text></svg>
+    <table id="day-table"><thead><tr><th>Date</th><th>Charged USD</th><th>Cap USD</th></tr></thead><tbody><tr ><td>2026-12-11</td><td>4.640000</td><td>5.000000</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Job health</h2>
+    <table id="job-table"><thead><tr><th>Job</th><th>Health</th><th>Client</th><th>Provider</th><th>Last status</th><th>Charged USD</th><th>Share</th><th>Schedule</th></tr></thead><tbody><tr data-health="waiting_on_human" data-job="solis-creative-watchdog"><td>solis-creative-watchdog</td><td>waiting_on_human</td><td>solis</td><td>local</td><td>stopped_cost_cap</td><td>4.640000</td><td>100.0%</td><td>0 7 * * *</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Usage by job</h2>
+    <div id="usage-by-job" class="tiles"></div>
+    <table id="usage-job-table"><thead><tr><th>Job</th><th>Charged USD</th><th>Tokens in</th><th>Tokens out</th><th>Share</th></tr></thead><tbody><tr ><td>solis-creative-watchdog</td><td>4.640000</td><td>1740</td><td>520</td><td>100.0%</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Worker health</h2>
+    <div id="worker-health" class="tiles"></div>
+    <table id="worker-table"><thead><tr><th>Worker</th><th>Health</th><th>Last status</th><th>Charged USD</th><th>Tokens</th></tr></thead><tbody><tr ><td>solis-creative-watchdog</td><td>waiting_on_human</td><td>stopped_cost_cap</td><td>4.640000</td><td>2260</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Spend mix</h2>
+    <table id="provider-table"><thead><tr><th>Provider</th><th>USD</th><th>Tokens</th></tr></thead><tbody><tr ><td>local</td><td>4.640000</td><td>2260</td></tr></tbody></table>
+    <table id="client-table"><thead><tr><th>Client</th><th>USD</th></tr></thead><tbody><tr ><td>solis</td><td>4.640000</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Run ledger</h2>
+    <table id="run-table"><thead><tr><th>Date</th><th>Job</th><th>Status</th><th>Charged USD</th><th>Attempts</th><th>Summary</th></tr></thead><tbody><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.180000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="approved_for_human_release" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>approved_for_human_release</td><td>0.180000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="stopped_cost_cap" data-date="2026-12-11" data-expensive="0" data-human="0"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>stopped_cost_cap</td><td>0.000000</td><td>0</td><td>stopped before run because max_run_usd</td></tr><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.180000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.500000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.900000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.900000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.900000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="draft_ready" data-date="2026-12-11" data-expensive="0" data-human="1"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>draft_ready</td><td>0.900000</td><td>1</td><td>Declarative SOP checked 5 steps for solis</td></tr><tr data-status="stopped_cost_cap" data-date="2026-12-11" data-expensive="0" data-human="0"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>stopped_cost_cap</td><td>0.000000</td><td>0</td><td>stopped before run because max_daily_usd</td></tr><tr data-status="stopped_cost_cap" data-date="2026-12-11" data-expensive="0" data-human="0"><td>2026-12-11</td><td>solis-creative-watchdog</td><td>stopped_cost_cap</td><td>0.000000</td><td>0</td><td>stopped before run because max_daily_usd</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Approval queue</h2>
+    <table id="approval-table"><thead><tr><th>Created</th><th>Job</th><th>Action</th><th>Status</th><th>Reviewer</th></tr></thead><tbody><tr ><td>2026-12-11T13:00:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>approved</td><td>Samar Hussain</td></tr><tr ><td>2026-12-11T13:25:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>pending</td><td>—</td></tr><tr ><td>2026-12-11T13:45:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>pending</td><td>—</td></tr><tr ><td>2026-12-11T14:01:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>pending</td><td>—</td></tr><tr ><td>2026-12-11T14:02:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>pending</td><td>—</td></tr><tr ><td>2026-12-11T14:03:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>pending</td><td>—</td></tr><tr ><td>2026-12-11T14:04:00Z</td><td>solis-creative-watchdog</td><td>send_client_email</td><td>pending</td><td>—</td></tr></tbody></table>
+  </section>
+</main>
+<script id="ops-data" type="application/json">{"agency":"Northline Media","alerts":[{"job_id":"solis-creative-watchdog","kind":"cap_stop","message":"Cost cap stopped solis-creative-watchdog on 2026-12-11 (max_run_usd) before spend 5.500000 USD."},{"job_id":"solis-creative-watchdog","kind":"cap_stop","message":"Cost cap stopped solis-creative-watchdog on 2026-12-11 (max_daily_usd) before spend 0.900000 USD."},{"job_id":"solis-creative-watchdog","kind":"cap_stop","message":"Cost cap stopped solis-creative-watchdog on 2026-12-11 (max_daily_usd) before spend 0.900000 USD."}],"api_spend_usd":"0.000000","approvals":[{"action":"send_client_email","approval_id":"apr_365a6d8f0355c6e8","created_at":"2026-12-11T13:00:00Z","job_id":"solis-creative-watchdog","reviewer":"Samar Hussain","status":"approved"},{"action":"send_client_email","approval_id":"apr_c594bfd038452150","created_at":"2026-12-11T13:25:00Z","job_id":"solis-creative-watchdog","reviewer":"","status":"pending"},{"action":"send_client_email","approval_id":"apr_180532e3a2ac4357","created_at":"2026-12-11T13:45:00Z","job_id":"solis-creative-watchdog","reviewer":"","status":"pending"},{"action":"send_client_email","approval_id":"apr_37128b8edb07d7b4","created_at":"2026-12-11T14:01:00Z","job_id":"solis-creative-watchdog","reviewer":"","status":"pending"},{"action":"send_client_email","approval_id":"apr_d86c90aba74381ec","created_at":"2026-12-11T14:02:00Z","job_id":"solis-creative-watchdog","reviewer":"","status":"pending"},{"action":"send_client_email","approval_id":"apr_6a9f8a81ca309ca7","created_at":"2026-12-11T14:03:00Z","job_id":"solis-creative-watchdog","reviewer":"","status":"pending"},{"action":"send_client_email","approval_id":"apr_55f1df6e373f8b62","created_at":"2026-12-11T14:04:00Z","job_id":"solis-creative-watchdog","reviewer":"","status":"pending"}],"clients":[{"client_id":"solis","spend_usd":"4.640000"}],"days":[{"cap_usd":"5.000000","date":"2026-12-11","over_cap":false,"spend_usd":"4.640000"}],"expensive_usd":"5.000000","generated_at":"2026-12-11T14:10:00Z","jobs":[{"charged_usd":"4.640000","client_id":"solis","estimated_tokens":900,"expensive":false,"health":"waiting_on_human","job_id":"solis-creative-watchdog","last_date":"2026-12-11","last_status":"stopped_cost_cap","max_run_usd":"1.000000","pending_approvals":6,"provider":"local","schedule_cron":"0 7 * * *","share":"100.0%","template_id":"solis_creative_watchdog","title":"Solis Creative Watchdog","tokens_in":1740,"tokens_out":520}],"last_backup":{"backup_id":"","created_at":"","manifest_sha256":"","verified":false},"local_date":"2026-12-11","max_daily_usd":"5.000000","min_gap_minutes":0,"network_mode":"offline","providers":[{"provider":"local","spend_usd":"4.640000","tokens":2260}],"runs":[{"attempts":1,"charged_usd":"0.180000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.180000","run_id":"run_207327b46ffd5eb0","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":1,"charged_usd":"0.180000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.180000","run_id":"run_fdf91a5f0e5bb496","status":"approved_for_human_release","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":0,"charged_usd":"0.000000","client_id":"solis","expensive":false,"human":false,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"5.500000","run_id":"run_ef07c1b83f3ce57d","status":"stopped_cost_cap","summary":"stopped before run because max_run_usd"},{"attempts":1,"charged_usd":"0.180000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.180000","run_id":"run_87e936e97961fe6d","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":1,"charged_usd":"0.500000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.500000","run_id":"run_f2b4b13b77100c33","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":1,"charged_usd":"0.900000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.900000","run_id":"run_9a6d293a9447d747","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":1,"charged_usd":"0.900000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.900000","run_id":"run_5db94caca0d70f03","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":1,"charged_usd":"0.900000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.900000","run_id":"run_958f51b2ff9e101d","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":1,"charged_usd":"0.900000","client_id":"solis","expensive":false,"human":true,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.900000","run_id":"run_5c4c82145998f658","status":"draft_ready","summary":"Declarative SOP checked 5 steps for solis"},{"attempts":0,"charged_usd":"0.000000","client_id":"solis","expensive":false,"human":false,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.900000","run_id":"run_b4e00bdc156772be","status":"stopped_cost_cap","summary":"stopped before run because max_daily_usd"},{"attempts":0,"charged_usd":"0.000000","client_id":"solis","expensive":false,"human":false,"job_id":"solis-creative-watchdog","local_date":"2026-12-11","proposed_usd":"0.900000","run_id":"run_75d2e4c0d2f653a4","status":"stopped_cost_cap","summary":"stopped before run because max_daily_usd"}],"simulated_spend_usd":"4.640000","timezone":"America/Chicago","today_remaining_usd":"0.360000","today_spend_usd":"4.640000","tokens_in":1740,"tokens_out":520,"usage_by_job":[{"charged_usd":"4.640000","job_id":"solis-creative-watchdog","share":"100.0%","tokens":2260,"tokens_in":1740,"tokens_out":520}],"window_spend_usd":"4.640000","worker_health":[{"charged_usd":"4.640000","health":"waiting_on_human","last_status":"stopped_cost_cap","tokens":2260,"worker":"solis-creative-watchdog"}]}</script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById("ops-data").textContent);
+  function showRuns(predicate) {
+    document.querySelectorAll("#run-table tbody tr").forEach(function (row) {
+      row.hidden = !predicate(row);
+    });
+  }
+  document.getElementById("job-search").addEventListener("input", function () {
+    var query = this.value.toLowerCase();
+    document.querySelectorAll("#job-table tbody tr").forEach(function (row) {
+      row.hidden = query.length > 0 && row.textContent.toLowerCase().indexOf(query) === -1;
+    });
+  });
+  document.querySelectorAll("[data-filter]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var filter = button.getAttribute("data-filter");
+      showRuns(function (row) {
+        if (filter === "all") return true;
+        if (filter === "alerts") {
+          return row.getAttribute("data-status") === "stopped_cost_cap" || row.getAttribute("data-status") === "failed" || row.getAttribute("data-expensive") === "1";
+        }
+        return row.getAttribute("data-human") === "1";
+      });
+    });
+  });
+  document.querySelectorAll("#burn-chart .bar").forEach(function (bar) {
+    function selectDay() {
+      var day = bar.getAttribute("data-date");
+      showRuns(function (row) { return row.getAttribute("data-date") === day; });
+    }
+    bar.addEventListener("click", selectDay);
+    bar.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        selectDay();
+      }
+    });
+  });
+  document.getElementById("reset-filters").addEventListener("click", function () {
+    document.querySelectorAll("tbody tr").forEach(function (row) { row.hidden = false; });
+    var search = document.getElementById("job-search");
+    search.value = "";
+  });
+  function addTile(host, title, detail) {
+    var tile = document.createElement("div");
+    tile.className = "tile";
+    var heading = document.createElement("strong");
+    heading.textContent = title;
+    var body = document.createElement("span");
+    body.textContent = detail;
+    tile.appendChild(heading);
+    tile.appendChild(body);
+    host.appendChild(tile);
+  }
+  var usageHost = document.getElementById("usage-by-job");
+  (data.usage_by_job || []).forEach(function (row) {
+    addTile(usageHost, row.job_id, row.charged_usd + " USD · " + row.tokens + " tokens · " + row.share);
+  });
+  var workerHost = document.getElementById("worker-health");
+  (data.worker_health || []).forEach(function (row) {
+    addTile(workerHost, row.worker, row.health + " · " + (row.last_status || "never run"));
+  });
+  window.OPS_DATA = data;
+})();
+</script>
+</body>
+</html>

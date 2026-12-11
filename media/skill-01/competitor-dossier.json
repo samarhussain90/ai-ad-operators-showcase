@@ -1,0 +1,374 @@
+{
+  "vertical": "U.S. direct-to-consumer sunglasses",
+  "competitors": [
+    {
+      "competitor_name": "goodr",
+      "domain": "goodr.com",
+      "active_ads_count": 128,
+      "longest_running_ad_days": 118,
+      "monthly_visits_est": 610000,
+      "traffic_trend_3m_pct": 22.5,
+      "signal_evidence": {
+        "active_ads_count": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled active count for U.S. ads. Ad Library link identifies the research surface."
+        },
+        "longest_running_ad_days": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled age of oldest active U.S. ad. Ad Library link identifies the research surface."
+        },
+        "monthly_visits_est": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November monthly visits for a U.S. traffic scope. No provider export was used."
+        },
+        "traffic_trend_3m_pct": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November versus August percentage change. No provider export was used."
+        }
+      },
+      "landing_page_urls": [
+        "https://goodr.com/collections/the-ogs"
+      ],
+      "offers": [
+        {
+          "offer_text": "Free U.S. standard shipping on orders $60+",
+          "pattern": "free_shipping_threshold",
+          "evidence_status": "observed",
+          "source_url": "https://goodr.com/collections/the-ogs",
+          "captured_at": "2026-12-11",
+          "source_note": "U.S. storefront shipping banner."
+        }
+      ],
+      "winning_creatives": [
+        {
+          "creative_id": "MODEL-GOODR-STATIC",
+          "format": "static",
+          "days_active": 97,
+          "is_active": true,
+          "hook_text": "Finish your run without pushing your shades back up.",
+          "visual_summary": "Runner cresting a hill at mile eight. One frame highlights the glasses still sitting high.",
+          "emotional_angle": "Freedom to focus",
+          "offer_callout": "Free U.S. standard shipping on orders $60+",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://goodr.com/collections/the-ogs",
+          "evidence_status": "illustrative",
+          "source_url": "https://goodr.com/collections/the-ogs",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        },
+        {
+          "creative_id": "MODEL-GOODR-VIDEO",
+          "format": "video",
+          "days_active": 118,
+          "is_active": true,
+          "hook_text": "The last thing you should adjust on mile eight is your glasses.",
+          "visual_summary": "Side profile through a hill repeat, with an uninterrupted finish before a two-color product reveal.",
+          "emotional_angle": "A run without small interruptions",
+          "offer_callout": "",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://goodr.com/collections/the-ogs",
+          "evidence_status": "illustrative",
+          "source_url": "https://goodr.com/collections/the-ogs",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        },
+        {
+          "creative_id": "MODEL-GOODR-UGC",
+          "format": "ugc",
+          "days_active": 49,
+          "is_active": true,
+          "hook_text": "What stayed put on my first trail race?",
+          "visual_summary": "Handheld post-run review cuts from the muddy trail to a close-up of the frames.",
+          "emotional_angle": "Unexpected comfort on a hard day",
+          "offer_callout": "",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://goodr.com/collections/the-ogs",
+          "evidence_status": "illustrative",
+          "source_url": "https://goodr.com/collections/the-ogs",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        }
+      ]
+    },
+    {
+      "competitor_name": "Blenders Eyewear",
+      "domain": "blenderseyewear.com",
+      "active_ads_count": 95,
+      "longest_running_ad_days": 97,
+      "monthly_visits_est": 530000,
+      "traffic_trend_3m_pct": 16,
+      "signal_evidence": {
+        "active_ads_count": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled active count for U.S. ads. Ad Library link identifies the research surface."
+        },
+        "longest_running_ad_days": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled age of oldest active U.S. ad. Ad Library link identifies the research surface."
+        },
+        "monthly_visits_est": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November monthly visits for a U.S. traffic scope. No provider export was used."
+        },
+        "traffic_trend_3m_pct": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November versus August percentage change. No provider export was used."
+        }
+      },
+      "landing_page_urls": [
+        "https://www.blenderseyewear.com/collections/all-sunglasses"
+      ],
+      "offers": [
+        {
+          "offer_text": "Free shipping on $60+ orders",
+          "pattern": "free_shipping_threshold",
+          "evidence_status": "observed",
+          "source_url": "https://www.blenderseyewear.com/",
+          "captured_at": "2026-12-11",
+          "source_note": "Threshold displayed in the U.S. storefront footer."
+        },
+        {
+          "offer_text": "Two eligible pairs for the price of one",
+          "pattern": "two_for_one",
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled offer for the test, with no storefront confirmation."
+        }
+      ],
+      "winning_creatives": [
+        {
+          "creative_id": "MODEL-BLENDERS-STATIC",
+          "format": "static",
+          "days_active": 76,
+          "is_active": true,
+          "hook_text": "Two looks. One weekend bag.",
+          "visual_summary": "Same person in two environments, mirrored lenses split against contrasting wardrobes.",
+          "emotional_angle": "Confidence to switch up a look",
+          "offer_callout": "Two eligible pairs for the price of one",
+          "asset_url_or_path": "https://www.blenderseyewear.com/cdn/shop/files/BLENDERS_2026_BFCM_Collection-Banner_01_ced7bd4a-8910-4f49-bfd3-8f00d8f52be7.webp?v=1795472919&width=800",
+          "landing_page_url": "https://www.blenderseyewear.com/collections/all-sunglasses",
+          "evidence_status": "illustrative",
+          "source_url": "https://www.blenderseyewear.com/collections/all-sunglasses",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association. Asset link is the official collection banner reference."
+        },
+        {
+          "creative_id": "MODEL-BLENDERS-VIDEO",
+          "format": "video",
+          "days_active": 97,
+          "is_active": true,
+          "hook_text": "From the first coffee to the last light.",
+          "visual_summary": "Fast lens-color match cuts between sidewalk and beach, ending on the frames together.",
+          "emotional_angle": "A polished look on the go",
+          "offer_callout": "Free shipping on $60+ orders",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://www.blenderseyewear.com/collections/all-sunglasses",
+          "evidence_status": "illustrative",
+          "source_url": "https://www.blenderseyewear.com/collections/all-sunglasses",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        }
+      ]
+    },
+    {
+      "competitor_name": "Shady Rays",
+      "domain": "shadyrays.com",
+      "active_ads_count": 70,
+      "longest_running_ad_days": 102,
+      "monthly_visits_est": 410000,
+      "traffic_trend_3m_pct": 12,
+      "signal_evidence": {
+        "active_ads_count": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled active count for U.S. ads. Ad Library link identifies the research surface."
+        },
+        "longest_running_ad_days": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled age of oldest active U.S. ad. Ad Library link identifies the research surface."
+        },
+        "monthly_visits_est": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November monthly visits for a U.S. traffic scope. No provider export was used."
+        },
+        "traffic_trend_3m_pct": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November versus August percentage change. No provider export was used."
+        }
+      },
+      "landing_page_urls": [
+        "https://shadyrays.com/",
+        "https://shadyrays.com/pages/protection-programs"
+      ],
+      "offers": [
+        {
+          "offer_text": "Up to two replacements for eligible lost or broken sunglasses within two years; processing fee applies",
+          "pattern": "guarantee",
+          "evidence_status": "observed",
+          "source_url": "https://shadyrays.com/pages/protection-programs",
+          "captured_at": "2026-12-11",
+          "source_note": "Terms for eligible non-prescription items purchased from Jan 1, 2023. Refer to exclusions and fee tiers."
+        },
+        {
+          "offer_text": "Add a second pair and get 25% off both pairs",
+          "pattern": "bundle",
+          "evidence_status": "observed",
+          "source_url": "https://shadyrays.com/pages/protection-programs",
+          "captured_at": "2026-12-11",
+          "source_note": "Cart markup displayed this second-pair offer. Storefront conditions can vary."
+        }
+      ],
+      "winning_creatives": [
+        {
+          "creative_id": "MODEL-SHADY-VIDEO",
+          "format": "video",
+          "days_active": 102,
+          "is_active": true,
+          "hook_text": "The lake gets your favorite pair. The weekend keeps going.",
+          "visual_summary": "A pair falls off a boat, then the sequence shows the choice to request a replacement.",
+          "emotional_angle": "Relief when an accident happens",
+          "offer_callout": "Up to two replacements for eligible lost or broken sunglasses within two years; processing fee applies",
+          "asset_url_or_path": "https://www.youtube.com/watch?v=MS5hQwsyZQk",
+          "landing_page_url": "https://shadyrays.com/pages/protection-programs",
+          "evidence_status": "illustrative",
+          "source_url": "https://shadyrays.com/pages/protection-programs",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association. Asset link points to a historical official YouTube campaign reference. Current Meta status and the modeled shot summary are unverified."
+        },
+        {
+          "creative_id": "MODEL-SHADY-DRAMA",
+          "format": "drama",
+          "days_active": 66,
+          "is_active": true,
+          "hook_text": "The spare pair left at home is having a very different Saturday.",
+          "visual_summary": "Split-screen skit contrasts the everyday frames at home with the pair packed for a kayak trip.",
+          "emotional_angle": "Preparation without overpacking",
+          "offer_callout": "Add a second pair and get 25% off both pairs",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://shadyrays.com/",
+          "evidence_status": "illustrative",
+          "source_url": "https://shadyrays.com/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        }
+      ]
+    },
+    {
+      "competitor_name": "Knockaround",
+      "domain": "knockaround.com",
+      "active_ads_count": 68,
+      "longest_running_ad_days": 77,
+      "monthly_visits_est": 370000,
+      "traffic_trend_3m_pct": 11,
+      "signal_evidence": {
+        "active_ads_count": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled active count for U.S. ads. Ad Library link identifies the research surface."
+        },
+        "longest_running_ad_days": {
+          "evidence_status": "illustrative",
+          "source_url": "https://www.facebook.com/ads/library/",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled age of oldest active U.S. ad. Ad Library link identifies the research surface."
+        },
+        "monthly_visits_est": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November monthly visits for a U.S. traffic scope. No provider export was used."
+        },
+        "traffic_trend_3m_pct": {
+          "evidence_status": "illustrative",
+          "source_url": null,
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled November versus August percentage change. No provider export was used."
+        }
+      },
+      "landing_page_urls": [
+        "https://knockaround.com/collections/buy-sunglasses-online"
+      ],
+      "offers": [
+        {
+          "offer_text": "Free shipping $50+",
+          "pattern": "free_shipping_threshold",
+          "evidence_status": "observed",
+          "source_url": "https://knockaround.com/pages/shipping",
+          "captured_at": "2026-12-11",
+          "source_note": "Threshold applies to eligible U.S. orders."
+        },
+        {
+          "offer_text": "Buy 1, get 1 free: the lower-priced eligible pair is discounted, one free pair per order",
+          "pattern": "bogo",
+          "evidence_status": "observed",
+          "source_url": "https://knockaround.com/collections/buy-sunglasses-online",
+          "captured_at": "2026-12-11",
+          "source_note": "A public page snapshot listed Dec 9–13, 2026 and exclusions for clearance, prescription, pre-orders, bulk personalization and gift cards. Campaign age is modeled and does not establish promotion duration."
+        }
+      ],
+      "winning_creatives": [
+        {
+          "creative_id": "MODEL-KNOCK-STATIC",
+          "format": "static",
+          "days_active": 76,
+          "is_active": true,
+          "hook_text": "One pair for the car. One pair for the day you forget the first.",
+          "visual_summary": "Two different pairs in an overhead shot, with glovebox and backpack labels.",
+          "emotional_angle": "Peace of mind when leaving in a hurry",
+          "offer_callout": "Free shipping $50+",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://knockaround.com/collections/buy-sunglasses-online",
+          "evidence_status": "illustrative",
+          "source_url": "https://knockaround.com/collections/buy-sunglasses-online",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        },
+        {
+          "creative_id": "MODEL-KNOCK-UGC",
+          "format": "ugc",
+          "days_active": 32,
+          "is_active": true,
+          "hook_text": "Picking a pair for me and one for my brother.",
+          "visual_summary": "Two people show contrasting styles in a quick handoff sequence, with an offer end card.",
+          "emotional_angle": "Sharing something practical",
+          "offer_callout": "Buy 1, get 1 free: the lower-priced eligible pair is discounted, one free pair per order",
+          "asset_url_or_path": null,
+          "landing_page_url": "https://knockaround.com/collections/buy-sunglasses-online",
+          "evidence_status": "illustrative",
+          "source_url": "https://knockaround.com/collections/buy-sunglasses-online",
+          "captured_at": "2026-12-11",
+          "source_note": "Modeled Meta creative, hook, active age and destination association."
+        }
+      ]
+    }
+  ],
+  "copy_examples": [
+    "Laminated polarized core stays sealed",
+    "See past the glare at first light"
+  ]
+}

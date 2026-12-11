@@ -1,0 +1,2 @@
+Verification summary from verify-quotes.json
+9 of 9 quotes verified.

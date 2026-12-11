@@ -1,0 +1,11 @@
+brand-voc-and-competitor-spy QA  v1.1.0
+SCORE 100.0/100 (10.0/10)  threshold 85.0  => PASS
+scope: fixture_validation  release_eligible: NO
+defects: 0 critical / 0 major / 0 minor
+
+  schema_and_completeness  100.0  (59/59 checks)
+  evidence_ledger          100.0  (68/68 checks)
+  offer_math               100.0  (58/58 checks)
+  originality              100.0  (42/42 checks)
+  andromeda_and_strategy   100.0  (103/103 checks)
+  compliance               100.0  (174/174 checks)

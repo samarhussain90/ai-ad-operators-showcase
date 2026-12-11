@@ -1,0 +1,2221 @@
+{
+  "skills": [
+    {
+      "id": "01",
+      "name": "Brand Voice & Competitor Spy",
+      "summary": "Customer reviews and competitor research become a scored Solis Brand Brain.",
+      "qa": "PASS · 100/100 fixture validation and 9/9 corpus quotes matched. Scaling scores and creative references use illustrative inputs.",
+      "before": [
+        {
+          "type": "table",
+          "title": "Customer language in the Solis demo corpus",
+          "columns": [
+            "Source",
+            "Recorded wording"
+          ],
+          "rows": [
+            [
+              "buyer interview",
+              "Honestly I bought them off an ad. Every sunglasses ad says lifetime durability and then the coating flakes by August, so I assume it's hype until I see it on a dashboard. The video where they left both pairs on a hot dashboard. That was the first time somebody showed me instead of telling me. And the ninety day thing. If I hate them I send them back and nobody charges me twelve bucks for the privilege. Center console. I have not moved them since June."
+            ],
+            [
+              "review export",
+              "Finally shades that stay put. Ran four miles in August humidity and never touched the nose bridge once. I have tried the stick-on pads, the croakie straps, and a pair of neon sport wraps that I was too embarrassed to wear to brunch afterwards. These look like normal everyday sunglasses and the bridge actually gets grippier as I warm up instead of sliding. I wore them straight from the trail to the coffee line and nobody could tell they were running glasses. Wish I had found these two summers ago. Email me at [email removed] if you want my route."
+            ],
+            [
+              "review export",
+              "Highway comfort is real. Drove five hours west into sunset glare with zero ear pinch — ordered a second pair for my travel duffel. My old designer pair clamped so hard behind my ears that I would pull it off right when the glare was worst, around five thirty on the interstate. These flex instead of squeeze and the polarization cuts the reflection off wet asphalt without blacking out my navigation screen. The pair in the console has been through a whole summer of dashboard heat and the lens still looks new."
+            ],
+            [
+              "review export",
+              "Good on the boat. I fish most Saturdays and I was not going to risk my expensive pair on the boat again. These stayed put when I leaned over the rail to net a bass and the glare off the noon chop was cut enough that I could see the weed line near the bank. Docking one star only because the case is basic. The 90 day trial made it easy to say yes, and I like that there was no restocking fee language hidden in the footer like the last brand I bought from."
+            ],
+            [
+              "review export",
+              "Great two pack. Bought the two-pack so one lives in the car and one lives in my work bag. Both pairs feel identical, light, and they fold flat enough to slide into the side pocket of my tote without a bulky clamshell case. The checkout was refreshingly simple with no countdown clock screaming at me. Customer care answered my sizing question within an hour and the replacement policy was spelled out in plain English right on the product page, which is the opposite of my last online sunglasses order."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dossier · illustrative scaling inputs",
+          "columns": [
+            "Brand",
+            "Active ads",
+            "Longest run",
+            "Monthly visits"
+          ],
+          "rows": [
+            [
+              "goodr",
+              "128",
+              "118 days",
+              "610,000"
+            ],
+            [
+              "Blenders Eyewear",
+              "95",
+              "97 days",
+              "530,000"
+            ],
+            [
+              "Shady Rays",
+              "70",
+              "102 days",
+              "410,000"
+            ],
+            [
+              "Knockaround",
+              "68",
+              "77 days",
+              "370,000"
+            ]
+          ],
+          "src": "media/skill-01/competitor-dossier.json"
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Solis brand intake",
+          "body": "Solis Polarized Shades · Direct-to-Consumer Performance Eyewear. For daily drivers, runners, and weekend boaters tired of choosing between flimsy budget shades that peel in car heat and fragile $200 designer frames they are afraid to wear outside, Solis Polarized Shades is the everyday endurance eyewear built to lock in through sweat and survive hot dashboards without pinching."
+        },
+        {
+          "type": "code",
+          "title": "Scaling spy · project root",
+          "body": "SKILL=skills-pro/01-brand-voc-and-competitor-spy\nOUT=live-test-outputs/01-brand-voc/scaling-spy\npython3 -B \"$SKILL/scripts/brand_brain_builder.py\" scaling-spy --dossier \"$OUT/competitor-dossier.json\" \\\n  --brand-brain \"$OUT/brand-brain.json\" --out-dir \"$OUT\""
+        }
+      ],
+      "output": [
+        {
+          "type": "table",
+          "title": "Scaling priorities · modeled signals",
+          "columns": [
+            "Rank",
+            "Brand",
+            "Score",
+            "Tier"
+          ],
+          "rows": [
+            [
+              "1",
+              "goodr",
+              "95",
+              "Hyper Scaling"
+            ],
+            [
+              "2",
+              "Blenders Eyewear",
+              "89",
+              "Hyper Scaling"
+            ],
+            [
+              "3",
+              "Shady Rays",
+              "76",
+              "Scaling"
+            ],
+            [
+              "4",
+              "Knockaround",
+              "64",
+              "Scaling"
+            ]
+          ],
+          "src": "media/skill-01/scaling-spy-report.json"
+        },
+        {
+          "type": "table",
+          "title": "Five vertical offer patterns",
+          "columns": [
+            "Pattern",
+            "Competitor examples",
+            "Snapshot / model"
+          ],
+          "rows": [
+            [
+              "free shipping threshold",
+              "Free U.S. standard shipping on orders $60+ · Free shipping on $60+ orders · Free shipping $50+",
+              "observed"
+            ],
+            [
+              "two for one",
+              "Two eligible pairs for the price of one",
+              "illustrative"
+            ],
+            [
+              "bundle",
+              "Add a second pair and get 25% off both pairs",
+              "observed"
+            ],
+            [
+              "guarantee",
+              "Up to two replacements for eligible lost or broken sunglasses within two years; processing fee applies",
+              "observed"
+            ],
+            [
+              "bogo",
+              "Buy 1, get 1 free: the lower-priced eligible pair is discounted, one free pair per order",
+              "observed"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Nine illustrative creative references",
+          "columns": [
+            "Brand",
+            "Format",
+            "Opening hook"
+          ],
+          "rows": [
+            [
+              "goodr",
+              "VIDEO",
+              "The last thing you should adjust on mile eight is your glasses."
+            ],
+            [
+              "goodr",
+              "STATIC",
+              "Finish your run without pushing your shades back up."
+            ],
+            [
+              "goodr",
+              "UGC",
+              "What stayed put on my first trail race?"
+            ],
+            [
+              "Blenders Eyewear",
+              "VIDEO",
+              "From the first coffee to the last light."
+            ],
+            [
+              "Blenders Eyewear",
+              "STATIC",
+              "Two looks. One weekend bag."
+            ],
+            [
+              "Shady Rays",
+              "VIDEO",
+              "The lake gets your favorite pair. The weekend keeps going."
+            ],
+            [
+              "Shady Rays",
+              "DRAMA",
+              "The spare pair left at home is having a very different Saturday."
+            ],
+            [
+              "Knockaround",
+              "STATIC",
+              "One pair for the car. One pair for the day you forget the first."
+            ],
+            [
+              "Knockaround",
+              "UGC",
+              "Picking a pair for me and one for my brother."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Brand Brain QA",
+          "body": "100/100 fixture validation. All six dimensions cleared the threshold.",
+          "src": "media/skill-01/validation.txt"
+        },
+        {
+          "type": "text",
+          "title": "Corpus check",
+          "body": "All nine checked quotes matched the corpus.",
+          "src": "media/skill-01/verify-quotes.json"
+        }
+      ],
+      "thumbnail": "media/skill-01/thumbnail.jpg",
+      "tier": "Day 1",
+      "mediaType": "Data",
+      "categories": [
+        "Research & Ops"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "02",
+      "name": "Static Ad Factory",
+      "summary": "Two Shady Rays references become zero-text Solis carbon copies.",
+      "qa": "LIVE VERIFIED · Three reference / recreation pairs. The V3 CLI clone passed its vision audit with zero critical failures. The separate factory batch passed QA on eight frames.",
+      "before": [
+        {
+          "type": "image",
+          "title": "Shady Rays · lifestyle",
+          "src": "media/skill-02/spy-shady-rays-5.jpg"
+        },
+        {
+          "type": "image",
+          "title": "Shady Rays · beach",
+          "src": "media/skill-02/spy-shady-rays-2.jpg"
+        },
+        {
+          "type": "image",
+          "title": "Earlier editorial-card render",
+          "src": "media/skill-02/09-editorial-letter-1080x1920.png"
+        },
+        {
+          "type": "image",
+          "src": "media/skill-02/spy-shady-rays-3.jpg",
+          "title": "Stacked product reference · Shady Rays"
+        }
+      ],
+      "input": [
+        {
+          "type": "image",
+          "title": "Locked Solis marketplace photograph",
+          "src": "media/skill-02/solis-marketplace-3x4.png"
+        },
+        {
+          "type": "code",
+          "title": "Recreate the lifestyle reference · project root",
+          "body": "python3 -B skills-pro/02-static-ad-factory-renderer/scripts/render_static_ads.py clone-reference --reference-ad live-test-outputs/02-static-ad-factory/real-spy-clone/spy-shady-rays-5.jpg --photo live-test-outputs/08-commercial-photoshoot/solis-marketplace-3x4.png --brand-brain live-test-outputs/01-brand-voc/solis-brand-brain.json --out runs/solis-lifestyle --aspect-ratio 1:1"
+        }
+      ],
+      "output": [
+        {
+          "type": "compare",
+          "title": "Lifestyle · reference to Solis",
+          "beforeSrc": "media/skill-02/spy-shady-rays-5.jpg",
+          "afterSrc": "media/skill-02/carbon-2-shady5-lifestyle-pure.png"
+        },
+        {
+          "type": "compare",
+          "title": "Beach · reference to Solis",
+          "beforeSrc": "media/skill-02/spy-shady-rays-2.jpg",
+          "afterSrc": "media/skill-02/carbon-1-shady2-beach-pure.png"
+        },
+        {
+          "type": "image",
+          "title": "Before / after layout",
+          "src": "media/skill-02/07-before-after-1080x1350.png"
+        },
+        {
+          "type": "image",
+          "title": "Persona creative",
+          "src": "media/skill-02/10-persona-card-1080x1350.png"
+        },
+        {
+          "type": "image",
+          "title": "Beach offer variation",
+          "src": "media/skill-02/clone-1-shady2-split-beach-offer.png"
+        },
+        {
+          "type": "compare",
+          "title": "V3 CLI carbon copy",
+          "body": "The vision audit passed layout fidelity, aspect ratio and text parity. The product remained unobstructed and the audit found zero competitor terms.",
+          "afterSrc": "media/skill-02/cloned-ad.png",
+          "beforeSrc": "media/skill-02/spy-shady-rays-3.jpg"
+        }
+      ],
+      "thumbnail": "media/skill-02/thumbnail.jpg",
+      "tier": "Day 1",
+      "mediaType": "Image",
+      "categories": [
+        "Static & Visual"
+      ],
+      "status": "LIVE VERIFIED"
+    },
+    {
+      "id": "03",
+      "name": "Winning Ad Video Analyzer",
+      "summary": "A four-cut reference yields three 20-second scripts and nine alternative hooks.",
+      "qa": "REVIEWED DRAFT · Local originality and semantic screens cleared. The package is marked for human review. No unapproved claims recorded.",
+      "before": [
+        {
+          "type": "video",
+          "title": "Four-cut competitor-format reference · constructed for the test",
+          "src": "media/skill-03/competitor-reference-4cut.mp4"
+        }
+      ],
+      "input": [
+        {
+          "type": "image",
+          "title": "Extracted angles · contact sheet",
+          "src": "media/skill-03/contact-sheet.png"
+        },
+        {
+          "type": "code",
+          "title": "Extract angle stills · project root",
+          "body": "python3 -B skills-pro/03-winning-ad-video-analyzer-cloner/scripts/analyze_and_clone.py extract-angle-stills live-test-outputs/03-video-analyzer-cloner/live-v2/evidence/manifest.json --out runs/reference/angles"
+        }
+      ],
+      "output": [
+        {
+          "type": "table",
+          "title": "Runner Morning Route · 20-second script",
+          "columns": [
+            "Time",
+            "Beat",
+            "Voiceover"
+          ],
+          "rows": [
+            [
+              "0–3s",
+              "hook",
+              "Morning prep on the wooden counter."
+            ],
+            [
+              "3–8.667s",
+              "context",
+              "Laying out the items for the daily route."
+            ],
+            [
+              "8.667–14.333s",
+              "demo",
+              "Picking up the Solis Horizon sunglasses from the counter."
+            ],
+            [
+              "14.333–20s",
+              "cta",
+              "Find your pair today."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Commuter Dashboard · 20-second script",
+          "columns": [
+            "Time",
+            "Beat",
+            "Voiceover"
+          ],
+          "rows": [
+            [
+              "0–3s",
+              "hook",
+              "Getting ready for the afternoon drive."
+            ],
+            [
+              "3–7.25s",
+              "demo",
+              "Placing the Solis Horizon on the center console."
+            ],
+            [
+              "7.25–11.5s",
+              "objection",
+              "Keeping gear ready in the vehicle."
+            ],
+            [
+              "11.5–15.75s",
+              "payoff",
+              "Ready for the drive ahead."
+            ],
+            [
+              "15.75–20s",
+              "cta",
+              "Find your pair today."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Trailhead Prep · 20-second script",
+          "columns": [
+            "Time",
+            "Beat",
+            "Voiceover"
+          ],
+          "rows": [
+            [
+              "0–3s",
+              "hook",
+              "Heading out to the trail."
+            ],
+            [
+              "3–6.4s",
+              "reframe",
+              "Choosing practical gear for the outdoors."
+            ],
+            [
+              "6.4–9.8s",
+              "context",
+              "Setting up beside the backpack."
+            ],
+            [
+              "9.8–13.2s",
+              "demo",
+              "Holding the Solis Horizon near the backpack."
+            ],
+            [
+              "13.2–16.6s",
+              "payoff",
+              "All set for the route."
+            ],
+            [
+              "16.6–20s",
+              "cta",
+              "Find your pair today."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Nine opening alternatives",
+          "columns": [
+            "Script",
+            "Angle",
+            "Spoken hook"
+          ],
+          "rows": [
+            [
+              "Runner Morning Route",
+              "Kitchen counter setup",
+              "Morning prep on the wooden counter."
+            ],
+            [
+              "Runner Morning Route",
+              "Overhead gear detail",
+              "Laying out the daily running gear."
+            ],
+            [
+              "Runner Morning Route",
+              "Side reach action",
+              "Reaching for the morning items."
+            ],
+            [
+              "Commuter Dashboard",
+              "Driver seat wide view",
+              "Getting ready for the afternoon drive."
+            ],
+            [
+              "Commuter Dashboard",
+              "Overhead console detail",
+              "Setting items on the console."
+            ],
+            [
+              "Commuter Dashboard",
+              "Side dashboard reach",
+              "Reaching toward the dashboard area."
+            ],
+            [
+              "Trailhead Prep",
+              "Trailhead wide view",
+              "Heading out to the trail."
+            ],
+            [
+              "Trailhead Prep",
+              "Overhead bench detail",
+              "Packing the gear for the day."
+            ],
+            [
+              "Trailhead Prep",
+              "Side bench reach",
+              "Reaching for the gear on the wood."
+            ]
+          ]
+        }
+      ],
+      "thumbnail": "media/skill-03/thumbnail.jpg",
+      "tier": "Day 1",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video",
+        "Research & Ops"
+      ],
+      "status": "REVIEWED DRAFT"
+    },
+    {
+      "id": "04",
+      "name": "Story & Pixar Ad Pipeline",
+      "summary": "A dockside storyboard becomes a voiced Seedance 2.5 product reveal.",
+      "qa": "PASS · 3.5 seconds, −13.8 LUFS. Vision review advanced the clip at 8/10 and flagged a slight bobber scale change at the midpoint.",
+      "before": [
+        {
+          "type": "text",
+          "title": "Opening-frame brief",
+          "body": "A single portrait frame from an original stylized clay 3D story, first-person view over a cedar kayak dock at dawn. A small blue cork bobber floats near the middle distance amid bright glints on the water. An adult hand in a saffron sleeve holds one pair of matte charcoal rectangular sunglasses by the temple at the left edge, with the nearest lens visible and rising toward the camera. The water looks the same everywhere until the lens crosses the bobber in the next shot. Natural coherent geometry. No writing, logos or extra props."
+        }
+      ],
+      "input": [
+        {
+          "type": "image",
+          "title": "Generated reference frame",
+          "src": "media/skill-04/lens-reference.jpg"
+        },
+        {
+          "type": "audio",
+          "title": "ElevenLabs · bobber narration",
+          "src": "media/skill-04/bobber.mp3"
+        },
+        {
+          "type": "code",
+          "title": "Assemble with narration and timed captions · project root",
+          "body": "out=\"live-test-outputs/04-story-pixar\"\nzsh live-test-outputs/squad2-stage.sh 04 assemble --audio \"$out/work/vo/mix.wav\" --captions \"$out/work/vo/timed.srt\" --output \"$out/solis-blue-bobber.mp4\""
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "The Blue Bobber · Seedance 2.5",
+          "src": "media/skill-04/solis-blue-bobber.mp4",
+          "poster": "media/skill-04/frame-start.png"
+        },
+        {
+          "type": "image",
+          "title": "Opening frame",
+          "src": "media/skill-04/frame-start.png"
+        },
+        {
+          "type": "image",
+          "title": "Midpoint · through the lens",
+          "src": "media/skill-04/frame-mid.png"
+        }
+      ],
+      "thumbnail": "media/skill-04/thumbnail.jpg",
+      "tier": "Day 14",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video",
+        "Audio & Voice"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "05",
+      "name": "Reel Production Pipeline",
+      "summary": "Dubbed creator footage and a product insert become a captioned split-screen reel.",
+      "qa": "ASSEMBLY VERIFIED · Split layout, timed captions and transition are present. The source lip-sync is approximate and winner performance is unverified.",
+      "before": [
+        {
+          "type": "video",
+          "title": "Dubbed creator source",
+          "src": "media/skill-05/dubbed-source.mp4"
+        },
+        {
+          "type": "video",
+          "title": "Product insert",
+          "src": "media/skill-05/product-insert.mp4"
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Assembly brief",
+          "body": "A 9:16 split-screen composition holds the product above the creator. The edit carries a persistent “Morning glare?” title and timed dialogue captions."
+        },
+        {
+          "type": "code",
+          "title": "Assemble the reel · project root",
+          "body": "python3 -B skills-pro/05-reel-video-production-pipeline/scripts/reel_pipeline.py assemble-reel --source live-test-outputs/05-reel-pipeline/dubbed-source.mp4 --cut-sheet live-test-outputs/05-reel-pipeline/split-cut-sheet.json --layout split-screen --title 'Morning glare?' --font '/System/Library/Fonts/Supplemental/Arial Bold.ttf' --finish native --keep-temp --preset veryfast --out live-test-outputs/05-reel-pipeline/solis-reel.mp4"
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "Solis · morning glare reel",
+          "src": "media/skill-05/solis-reel.mp4",
+          "poster": "media/skill-05/split-screen-frame.webp"
+        }
+      ],
+      "thumbnail": "media/skill-05/thumbnail.jpg",
+      "tier": "Day 14",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video"
+      ],
+      "status": "ASSEMBLY VERIFIED"
+    },
+    {
+      "id": "06",
+      "name": "AI UGC & Character Studio",
+      "summary": "A locked creator sheet and a raw talking-head take become a finished UGC spot.",
+      "qa": "LIVE VERIFIED · −15.1 LUFS. The neutral sheet background persisted in the render. Independent transcription missed the opening phrase.",
+      "before": [
+        {
+          "type": "video",
+          "title": "Raw Seedance creator take",
+          "src": "media/skill-06/solis-raw.mp4"
+        }
+      ],
+      "input": [
+        {
+          "type": "image",
+          "title": "Face-once identity sheet",
+          "src": "media/skill-06/face-once.png"
+        },
+        {
+          "type": "code",
+          "title": "Finish the creator take · project root",
+          "body": "python3 -B skills-pro/06-ai-ugc-and-consistent-character-studio/scripts/ugc_studio.py de-ai-finish --input live-test-outputs/06-ai-ugc/solis-raw.mp4 --output live-test-outputs/06-ai-ugc/solis-finished.mp4 --punch-in 1.04"
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "Solis · finished creator spot",
+          "src": "media/skill-06/solis-finished.mp4",
+          "poster": "media/skill-06/frame-2.webp"
+        },
+        {
+          "type": "audio",
+          "title": "ElevenLabs · voice design 1",
+          "src": "media/skill-06/voice-design-preview-1.mp3"
+        },
+        {
+          "type": "audio",
+          "title": "ElevenLabs · voice design 2",
+          "src": "media/skill-06/voice-design-preview-2.mp3"
+        },
+        {
+          "type": "audio",
+          "title": "ElevenLabs · voice design 3",
+          "src": "media/skill-06/voice-design-preview-3.mp3"
+        }
+      ],
+      "thumbnail": "media/skill-06/thumbnail.jpg",
+      "tier": "Day 14",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video",
+        "Audio & Voice"
+      ],
+      "status": "LIVE VERIFIED"
+    },
+    {
+      "id": "07",
+      "name": "Animation Drama Studio",
+      "summary": "A rejected opening and two original music takes become a 15-second singing drama.",
+      "qa": "PASS · Gold karaoke and burned captions verified. The saved meter log reads −13.3 LUFS. The sung brand name was imperfectly transcribed.",
+      "before": [
+        {
+          "type": "video",
+          "title": "Rejected opening · original shot",
+          "src": "media/skill-07/shot_001-original.mp4"
+        }
+      ],
+      "input": [
+        {
+          "type": "audio",
+          "title": "Suno / MusicAPI Sonic · take 1",
+          "src": "media/skill-07/take_1.mp3"
+        },
+        {
+          "type": "audio",
+          "title": "Suno / MusicAPI Sonic · take 2",
+          "src": "media/skill-07/take_2.mp3"
+        },
+        {
+          "type": "text",
+          "title": "Locked lyric",
+          "body": "[Hook]\nI grabbed my shades, the film had peeled\nMy carpool ride, the shame was real\n\n[Chorus]\nI slid my Solis on that day\nThose road reflections eased away\nI lent my spare to cut her glare\nTap for your Solis pair"
+        },
+        {
+          "type": "code",
+          "title": "Assemble the locked run · project root",
+          "body": "zsh live-test-outputs/squad2-stage.sh 07 assemble"
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "The Carpool Witness · 15-second master",
+          "src": "media/skill-07/solis-polarized-shades-the-carpool-witness-H1.mp4",
+          "poster": "media/skill-07/frame-hook.png"
+        },
+        {
+          "type": "image",
+          "title": "Opening hook",
+          "src": "media/skill-07/frame-hook.png"
+        },
+        {
+          "type": "image",
+          "title": "Midpoint",
+          "src": "media/skill-07/frame-mid.png"
+        },
+        {
+          "type": "image",
+          "title": "Gold karaoke proof",
+          "src": "media/skill-07/frame-karaoke.png"
+        }
+      ],
+      "thumbnail": "media/skill-07/thumbnail.jpg",
+      "tier": "Day 14",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video",
+        "Audio & Voice"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "08",
+      "name": "Commercial Product Photoshoot",
+      "summary": "A locked packshot becomes a studio hero and a marketplace product photograph.",
+      "qa": "Studio composite passed at 720 × 1280 with zero mismatches across 64,312 opaque product pixels. The photographic render received a visual geometry assessment.",
+      "before": [
+        {
+          "type": "image",
+          "title": "Original locked product packshot",
+          "src": "media/skill-08/product-packshot.png"
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Studio art direction",
+          "body": "Warm off-white infinity sweep, low stone riser, large softbox to the left and a muted sea-glass bounce. Place the riser edge and a faint contact shadow immediately below the reserved sunglasses position."
+        },
+        {
+          "type": "code",
+          "title": "Render the locked studio composition",
+          "body": "python3 -B skills-pro/08-commercial-product-photoshoot-pipeline/scripts/photoshoot_pipeline.py render-stills --env-file /tmp/aao-live-test.env --brief live-test-outputs/08-commercial-photoshoot/brief.json --output-dir live-test-outputs/08-commercial-photoshoot/render"
+        }
+      ],
+      "output": [
+        {
+          "type": "image",
+          "title": "Marketplace product photograph · 3:4",
+          "src": "media/skill-08/solis-marketplace-3x4.png"
+        },
+        {
+          "type": "image",
+          "title": "Vertical studio composition · 9:16",
+          "src": "media/skill-08/sol-01-studio-vertical.png"
+        },
+        {
+          "type": "image",
+          "title": "Reference-guided photographic preview",
+          "src": "media/skill-08/routed-preview.png"
+        },
+        {
+          "type": "image",
+          "title": "Studio composite preview",
+          "src": "media/skill-08/studio-preview.png"
+        }
+      ],
+      "thumbnail": "media/skill-08/thumbnail.jpg",
+      "tier": "Day 14",
+      "mediaType": "Image",
+      "categories": [
+        "Static & Visual"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "09",
+      "name": "CRO Funnel Builder",
+      "summary": "A crawled competitor product page becomes a Solis funnel with a side-by-side layout comparison.",
+      "qa": "Four original page audits passed. The VSL gate marked ship readiness false. V3 brand-leak gate PASS. V3 visual QA PASS. Automated visual review scored 10/10. The retry cleared the initial tier-switch failure. Shopify export PASS with zero Liquid, schema and asset validation errors.",
+      "before": [
+        {
+          "type": "text",
+          "title": "Offer record",
+          "body": "Solis Horizon Zero-Slip Polarized Sunglasses (Single) · $68 one-time purchase · 90-day trial."
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Product-page manifest",
+          "body": "The solis-horizon-single offer and Solis Brand Brain supply the promise, proof, price and CTA destinations for four page templates."
+        },
+        {
+          "type": "code",
+          "title": "Build the direct product page",
+          "body": "python3 -B skills-pro/09-cro-advertorial-and-funnel-builder/scripts/funnel_builder.py build-page --brand-brain live-test-outputs/01-brand-voc/solis-brand-brain.json --template direct-pdp --out live-test-outputs/09-cro-funnel/direct_pdp.html --manifest-out live-test-outputs/09-cro-funnel/direct_pdp.manifest.json"
+        }
+      ],
+      "output": [
+        {
+          "type": "html",
+          "title": "Direct product page",
+          "src": "media/skill-09/direct_pdp.html"
+        },
+        {
+          "type": "html",
+          "title": "Advertorial",
+          "src": "media/skill-09/advertorial.html"
+        },
+        {
+          "type": "html",
+          "title": "Listicle",
+          "src": "media/skill-09/listicle.html"
+        },
+        {
+          "type": "html",
+          "title": "VSL bridge",
+          "src": "media/skill-09/vsl_bridge.html"
+        },
+        {
+          "type": "table",
+          "title": "Page audit",
+          "columns": [
+            "Page",
+            "Checks passed",
+            "Words",
+            "Verdict"
+          ],
+          "rows": [
+            [
+              "Direct product page",
+              "14",
+              "1188",
+              "PASS"
+            ],
+            [
+              "Advertorial",
+              "13",
+              "1019",
+              "PASS"
+            ],
+            [
+              "Listicle",
+              "13",
+              "1035",
+              "PASS"
+            ],
+            [
+              "VSL bridge",
+              "13",
+              "987",
+              "PASS"
+            ]
+          ]
+        }
+      ],
+      "v3": {
+        "status": "clone and Shopify export available",
+        "before": [
+          {
+            "type": "image",
+            "src": "media/skill-09/v3/reference-fold.webp",
+            "title": "Carepod One · captured desktop fold"
+          },
+          {
+            "type": "image",
+            "src": "media/skill-09/v3/reference-mobile.webp",
+            "title": "Carepod One · captured mobile fold"
+          },
+          {
+            "type": "text",
+            "title": "Original competitor page",
+            "body": "Carepod One · live product page used in the crawl.",
+            "src": "https://hellocarepod.com/products/carepod-one",
+            "linkLabel": "Open original competitor page"
+          }
+        ],
+        "input": [
+          {
+            "type": "table",
+            "title": "Crawled layout blueprint",
+            "columns": [
+              "Section",
+              "Component"
+            ],
+            "rows": [
+              [
+                "1",
+                "announcement bar"
+              ],
+              [
+                "2",
+                "navbar"
+              ],
+              [
+                "3",
+                "hero buy box"
+              ],
+              [
+                "4",
+                "benefits strip"
+              ],
+              [
+                "5",
+                "image banner"
+              ],
+              [
+                "6",
+                "features grid"
+              ],
+              [
+                "7",
+                "image banner"
+              ],
+              [
+                "8",
+                "comparison table"
+              ],
+              [
+                "9",
+                "reviews grid"
+              ],
+              [
+                "10",
+                "faq"
+              ],
+              [
+                "11",
+                "testimonial ugc"
+              ],
+              [
+                "12",
+                "cta band"
+              ],
+              [
+                "13",
+                "footer"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "title": "Offer interaction",
+            "body": "The crawler observed 3 reference tiers. A tier click updated the price readout. The Solis clone uses this blueprint and the Solis Brand Brain."
+          }
+        ],
+        "output": [
+          {
+            "type": "html",
+            "title": "Solis · V3 cloned product page",
+            "src": "media/skill-09/v3/solis-clone.html"
+          },
+          {
+            "type": "compare",
+            "title": "Carepod vs Solis · desktop fold",
+            "beforeSrc": "media/skill-09/v3/reference-fold.webp",
+            "afterSrc": "media/skill-09/v3/solis-fold.webp"
+          },
+          {
+            "type": "image",
+            "title": "Carepod reference",
+            "src": "media/skill-09/v3/reference-fold.webp"
+          },
+          {
+            "type": "image",
+            "title": "Solis clone",
+            "src": "media/skill-09/v3/solis-fold.webp"
+          },
+          {
+            "type": "code",
+            "title": "Shopify section · Liquid excerpt",
+            "src": "media/skill-09/v3/solis-section.liquid",
+            "body": "{%- comment -%} aao-funnel-builder export | clone-funnel 3.0.0 | slug solis-pdp | brand Solis Polarized Shades\nBlueprint design tokens are baked into the stylesheet; all copy, prices, images and cart variant ids are editable\nin the theme editor. Checkout buttons use /cart/{variant_id}:{qty}?discount=CODE permalinks once variant ids are set.\n{%- endcomment -%}\n{{ 'aao-solis-pdp.css' | asset_url | stylesheet_tag }}"
+          }
+        ]
+      },
+      "thumbnail": "media/skill-09/v3/solis-fold.webp",
+      "tier": "Day 30",
+      "mediaType": "Interactive HTML",
+      "categories": [
+        "Funnels & HTML"
+      ],
+      "status": "QA FINDING"
+    },
+    {
+      "id": "10",
+      "name": "AI Employees & Autonomous Ops",
+      "summary": "A weekly CPA snapshot becomes an approval-bound alert draft and an audited release receipt.",
+      "qa": "The draft and release runs made zero network calls. Two cost-cap tests stopped before charging. The ledger records $4.64 in simulated spend.",
+      "before": [
+        {
+          "type": "table",
+          "title": "Solis account snapshot",
+          "columns": [
+            "Window",
+            "Spend",
+            "Purchases",
+            "Observed CPA",
+            "Target CPA"
+          ],
+          "rows": [
+            [
+              "2026-12-01 to 2026-12-07",
+              "400.00",
+              "24",
+              "16.67",
+              "28.00"
+            ]
+          ]
+        }
+      ],
+      "input": [
+        {
+          "type": "flow",
+          "title": "Creative watchdog SOP",
+          "steps": [
+            "Read observed_cpa, target_cpa, spend_usd_window, and purchases for the named Solis account window.",
+            "Compare observed CPA with the target and note whether the window is above or below the cap.",
+            "Name the top_ad_name and the window_label in a plain-language alert draft.",
+            "Address the draft to the alert_channel as a Slack message plus an email the operator can paste.",
+            "Mark the draft DRAFT and stop. Do not send mail, post to Slack, or change a live ad budget."
+          ]
+        },
+        {
+          "type": "code",
+          "title": "Compile the Solis watchdog SOP",
+          "body": "python3 -B ai_ops_manager.py compile-sop --sop solis-creative-watchdog-sop.md --workspace org --mode v2 --now 2026-12-11T12:01:00Z"
+        }
+      ],
+      "output": [
+        {
+          "type": "html",
+          "title": "Operations dashboard",
+          "src": "media/skill-10/ops-dashboard.html"
+        },
+        {
+          "type": "table",
+          "title": "Job audit · simulated spend",
+          "columns": [
+            "Run",
+            "Outcome",
+            "Network calls",
+            "Charged USD"
+          ],
+          "rows": [
+            [
+              "draft",
+              "draft_ready",
+              "0",
+              "0.180000"
+            ],
+            [
+              "approved",
+              "approved_for_human_release",
+              "0",
+              "0.180000"
+            ],
+            [
+              "over-cap",
+              "stopped_cost_cap",
+              "0",
+              "0.000000"
+            ],
+            [
+              "daily-block",
+              "draft_ready",
+              "0",
+              "0.500000"
+            ]
+          ]
+        }
+      ],
+      "thumbnail": "media/skill-10/thumbnail.jpg",
+      "tier": "Day 45",
+      "mediaType": "Interactive HTML",
+      "categories": [
+        "Funnels & HTML",
+        "Research & Ops"
+      ],
+      "status": "DRY RUN VERIFIED"
+    },
+    {
+      "id": "11",
+      "name": "Viral Shortform & ManyChat",
+      "summary": "Ranked search questions become a reel hook and a comment-to-DM guide flow.",
+      "qa": "The local ManyChat build sheet validated. The four-part motion brief passed gate D2. The tournament advanced v03 to paid-ready.",
+      "before": [
+        {
+          "type": "table",
+          "title": "US search fixture · November",
+          "columns": [
+            "Question",
+            "Monthly searches",
+            "Intent"
+          ],
+          "rows": [
+            [
+              "How do polarized lenses cut water glare?",
+              "240",
+              "3"
+            ],
+            [
+              "How do polarized sunglasses work?",
+              "480",
+              "2"
+            ],
+            [
+              "What are polarized sunglasses?",
+              "880",
+              "1"
+            ],
+            [
+              "Which polarized sunglasses work on the water?",
+              "90",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Solis comment CTA",
+          "body": "Solis Polarized Shades · $68.00 once. Comment GLARE for the glare test card."
+        },
+        {
+          "type": "code",
+          "title": "Compile the flow",
+          "body": "python3 -B manychat_funnel_engine.py build-flow --brief solis-brief.json --out flow.json"
+        },
+        {
+          "type": "code",
+          "title": "Generate the spoken hook",
+          "body": "python3 -B manychat_funnel_engine.py mine-question-hooks --brief solis-brief.json --questions questions.csv --provider openrouter --model openai/gpt-4o-mini --out live-llm-reel.json"
+        }
+      ],
+      "output": [
+        {
+          "type": "flow",
+          "title": "GLARE · Instagram DM sequence",
+          "steps": [
+            "Comment GLARE for the glare test card. The configured trigger accepts any qualifying comment.",
+            "Send the glare test card here? • Send the guide / No thanks",
+            "Where does glare hit you most? • On the highway / On the water / Skip",
+            "Do you want one pair or a car bag duo? • One pair / Car bag duo / Skip",
+            "Here is the glare test card. Solis Polarized Shades · $68.00 once. The email copy is optional.",
+            "Email me the glare test card and one follow-up about Solis Polarized Shades three days later. I can unsubscribe at any time."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ranked question hook matrix",
+          "columns": [
+            "Rank",
+            "Question",
+            "Searches",
+            "Intent"
+          ],
+          "rows": [
+            [
+              "1",
+              "How do polarized lenses cut water glare?",
+              "240",
+              "3"
+            ],
+            [
+              "2",
+              "Which polarized sunglasses work on the water?",
+              "90",
+              "3"
+            ],
+            [
+              "3",
+              "How do polarized sunglasses work?",
+              "480",
+              "2"
+            ],
+            [
+              "4",
+              "What are polarized sunglasses?",
+              "880",
+              "1"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Generated reel hook",
+          "body": "How do polarized lenses reduce glare from water?"
+        }
+      ],
+      "thumbnail": "media/skill-11/thumbnail.jpg",
+      "tier": "Day 45",
+      "mediaType": "Data",
+      "categories": [
+        "Research & Ops"
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "id": "12",
+      "name": "API Key Vault",
+      "summary": "Six configured provider credentials receive read-only live authentication checks.",
+      "qa": "Six of six configured credentials returned AUTH OK in the recorded live check.",
+      "before": [
+        {
+          "type": "text",
+          "title": "Vault inventory",
+          "body": "Six configured services need a read-only provider probe to confirm authentication."
+        }
+      ],
+      "input": [
+        {
+          "type": "code",
+          "title": "Verify configured services",
+          "body": "python3 skills-pro/12-api-key-vault-and-t3-bootstrapper/scripts/t3_vault_setup.py check-keys --live"
+        }
+      ],
+      "output": [
+        {
+          "type": "table",
+          "title": "Recorded live authentication",
+          "columns": [
+            "Credential name",
+            "Result"
+          ],
+          "rows": [
+            [
+              "FAL_KEY",
+              "AUTH OK"
+            ],
+            [
+              "GEMINI_API_KEY",
+              "AUTH OK"
+            ],
+            [
+              "OPENROUTER_API_KEY",
+              "AUTH OK"
+            ],
+            [
+              "OPENAI_API_KEY",
+              "AUTH OK"
+            ],
+            [
+              "ELEVENLABS_API_KEY",
+              "AUTH OK"
+            ],
+            [
+              "MUSICAPI_API_KEY",
+              "AUTH OK"
+            ]
+          ]
+        }
+      ],
+      "thumbnail": "media/skill-12/thumbnail.jpg",
+      "tier": "Day 1",
+      "mediaType": "Data",
+      "categories": [
+        "Research & Ops"
+      ],
+      "status": "LIVE VERIFIED"
+    },
+    {
+      "id": "13",
+      "name": "Paid Media Buyer",
+      "summary": "A seven-day Meta CSV becomes ad-level kill, iterate, hold and scale recommendations.",
+      "qa": "The v2 Pro report covers 19 ads and 28 purchases. Verdicts total one kill, one hook iteration, one scale by 20% and 16 holds. The report mode is recommendation only.",
+      "before": [
+        {
+          "type": "table",
+          "title": "Meta CSV · Dec 1–7",
+          "columns": [
+            "Ad ID",
+            "Variant",
+            "Spend USD",
+            "Impressions",
+            "Purchases"
+          ],
+          "rows": [
+            [
+              "9001",
+              "glare-drive",
+              "400",
+              "40000",
+              "24"
+            ],
+            [
+              "9002",
+              "water-day",
+              "160",
+              "12000",
+              "1"
+            ],
+            [
+              "9003",
+              "trail-run",
+              "160",
+              "16000",
+              "0"
+            ],
+            [
+              "9004",
+              "champions",
+              "80",
+              "6000",
+              "3"
+            ],
+            [
+              "9200",
+              "glare-drive",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9201",
+              "glare-drive",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9202",
+              "glare-drive",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9203",
+              "glare-drive",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9204",
+              "glare-drive",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9205",
+              "water-day",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9206",
+              "water-day",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9207",
+              "water-day",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9208",
+              "water-day",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9209",
+              "water-day",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9210",
+              "trail-run",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9211",
+              "trail-run",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9212",
+              "trail-run",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9213",
+              "trail-run",
+              "13.33",
+              "1500",
+              "0"
+            ],
+            [
+              "9214",
+              "trail-run",
+              "13.33",
+              "1500",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "input": [
+        {
+          "type": "code",
+          "title": "Run the seven-day Meta report",
+          "body": "python3 -B ad_decision_engine_pro.py report solis-7day-meta.csv --platform meta --account 2001 --start 2026-12-01 --end 2026-12-07 --plan launch-plan.json --preset evolve --mature --active-campaign concepts --champion-load-rate 0.94 --target-aov 60 --target-roas 2.5 --scale-input scale-series.json --output pro-report.json --ledger hit-rate-ledger.jsonl --learnings-out learnings-feed.json"
+        },
+        {
+          "type": "text",
+          "title": "Decision policy",
+          "body": "The v2 Pro report is archived with the Batch 2 handoff. Scale CPA ceiling $30, scale ROAS minimum 3.0, minimum conversions 3."
+        }
+      ],
+      "output": [
+        {
+          "type": "table",
+          "title": "V2 Pro verdicts",
+          "columns": [
+            "Ad",
+            "Angle",
+            "Verdict",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "9001",
+              "windshield",
+              "SCALE +20%",
+              "winner promote then sniper"
+            ],
+            [
+              "9002",
+              "dock",
+              "KILL",
+              "offer page problem"
+            ],
+            [
+              "9003",
+              "switchback",
+              "ITERATE HOOK",
+              "attention problem"
+            ],
+            [
+              "9004",
+              "bench",
+              "HOLD",
+              "champions protected bench"
+            ],
+            [
+              "9200",
+              "visor",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9201",
+              "wetroad",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9202",
+              "windshield-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9203",
+              "visor-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9204",
+              "wetroad-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9205",
+              "boat",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9206",
+              "creek",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9207",
+              "dock-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9208",
+              "boat-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9209",
+              "creek-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9210",
+              "sweat",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9211",
+              "weight",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9212",
+              "switchback-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9213",
+              "sweat-url2",
+              "HOLD",
+              "unclassified new concept"
+            ],
+            [
+              "9214",
+              "weight-url2",
+              "HOLD",
+              "unclassified new concept"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Fatigue alerts",
+          "body": "All 19 ads returned NO_PRIOR_WINDOW. The system needs a comparable earlier window to measure the change in frequency and CPA."
+        }
+      ],
+      "thumbnail": "media/skill-13/thumbnail.jpg",
+      "tier": "Day 30",
+      "mediaType": "Data",
+      "categories": [
+        "Research & Ops"
+      ],
+      "status": "REPORT VERIFIED"
+    },
+    {
+      "id": "14",
+      "name": "Self-Improving Creative Loop",
+      "summary": "Ad-level verdicts turn into winning, iterate and killed angles and two rendered challengers.",
+      "qa": "The v2 brief separates one winning, one iterate and one killed angle. The renderer recorded PASS for two 1080 × 1350 challenger PNGs.",
+      "before": [
+        {
+          "type": "text",
+          "title": "Paid-media handoff",
+          "body": "19 ad decisions from the Solis Meta report, including a windshield glare winner, a trail-fit hook to iterate and a water-glare angle to kill."
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Brand Brain visual anchor",
+          "body": "Macro split photo comparing blistered spray coating vs crisp Dual-Bonded TAC lens"
+        },
+        {
+          "type": "code",
+          "title": "Render the challenger batch",
+          "body": "python3 -B render_static_ads.py --brand-brain solis-brand-brain.json --batch2-brief batch2-brief.json --sizes 1080x1350 --out live-test-outputs/14-self-improving-loop/batch2-pngs"
+        }
+      ],
+      "output": [
+        {
+          "type": "image",
+          "title": "Before / after challenger",
+          "src": "media/skill-14/07-before-after-1080x1350.png"
+        },
+        {
+          "type": "image",
+          "title": "Persona card challenger",
+          "src": "media/skill-14/10-persona-card-1080x1350.png"
+        },
+        {
+          "type": "table",
+          "title": "Angle decisions",
+          "columns": [
+            "Verdict",
+            "Angle"
+          ],
+          "rows": [
+            [
+              "Winning",
+              "low-sun-glare"
+            ],
+            [
+              "Iterate",
+              "all-day-fit"
+            ],
+            [
+              "Killed",
+              "water-glare"
+            ]
+          ]
+        }
+      ],
+      "thumbnail": "media/skill-14/thumbnail.jpg",
+      "tier": "Day 30",
+      "mediaType": "Image",
+      "categories": [
+        "Static & Visual",
+        "Research & Ops"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "15",
+      "name": "Agency Client Engine",
+      "summary": "A Solis account audit becomes a client pitch and a 30-day renewal review.",
+      "qa": "PASS WITH FINDINGS · The pitch includes three embedded creatives and the renewal model returns RENEW. Financial inputs are demo estimates.",
+      "before": [
+        {
+          "type": "table",
+          "title": "Account observations",
+          "columns": [
+            "Observation",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "The winning windshield ad spent $400 at a $16.67 CPA and a 4.08 ROAS in the 1-7 December window.",
+              "Skill 13 evolve report, ad 9001"
+            ],
+            [
+              "The dock static earned loads and then converted 1 purchase in 230 sessions.",
+              "Skill 13 evolve report, ad 9002"
+            ],
+            [
+              "The trail-run opening sat at a 10% hook rate and a 0.5% outbound CTR.",
+              "Skill 13 evolve report, ad 9003"
+            ]
+          ]
+        }
+      ],
+      "input": [
+        {
+          "type": "table",
+          "title": "Proposal assumptions",
+          "columns": [
+            "Metric",
+            "Estimate"
+          ],
+          "rows": [
+            [
+              "Monthly ad spend",
+              "$8,000"
+            ],
+            [
+              "AOV",
+              "$86"
+            ],
+            [
+              "Gross margin",
+              "62%"
+            ],
+            [
+              "Blended ROAS",
+              "2.4×"
+            ],
+            [
+              "Monthly retainer",
+              "$3,000"
+            ]
+          ]
+        },
+        {
+          "type": "code",
+          "title": "Proposal command",
+          "body": "python3 -B agency_engine_pro.py proposal --input proposal-input.json --as-of 2026-12-11 --output proposal.md --json-output roi-ledger.json"
+        }
+      ],
+      "output": [
+        {
+          "type": "html",
+          "title": "Agency pitch deck",
+          "src": "media/skill-15/pitch-deck.html"
+        },
+        {
+          "type": "html",
+          "title": "30-day renewal review",
+          "src": "media/skill-15/renewal-30.html"
+        }
+      ],
+      "thumbnail": "media/skill-15/pitch-preview.jpg",
+      "tier": "Day 45",
+      "mediaType": "Interactive HTML",
+      "categories": [
+        "Funnels & HTML",
+        "Research & Ops"
+      ],
+      "status": "PASS WITH FINDINGS"
+    },
+    {
+      "id": "16",
+      "name": "Skool Growth & Retention OS",
+      "summary": "A consent-cleared call excerpt becomes a paid vertical cut beside a six-month cohort forecast.",
+      "qa": "PASS WITH FINDINGS · One paid placement cleared the consent ledger. The six-month forecast uses the first six rows of the 12-month model.",
+      "before": [
+        {
+          "type": "video",
+          "title": "Source call · synthetic test pattern",
+          "src": "media/skill-16/call-12s.mp4",
+          "poster": "media/skill-16/call-12s-poster.jpg"
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Approved transcript cue",
+          "body": "1\n00:00:00,000 --> 00:00:12,000\nMara Chen: Watch the terminal validator catch a bad claim before a dollar is spent. The qa gate passed and the ledger check passed."
+        },
+        {
+          "type": "code",
+          "title": "Consent-aware extraction",
+          "body": "python3 -B extract_call_clips.py --transcript call.srt --ledger consent-ledger.tsv --video call-12s.mp4 --event-id W01 --call-date 2026-12-11 --min-seconds 8 --max-seconds 12 --out-dir clips/extract --json"
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "Paid vertical edit · W01-R01",
+          "src": "media/skill-16/W01-R01.mp4",
+          "poster": "media/skill-16/W01-R01-poster.jpg"
+        },
+        {
+          "type": "table",
+          "title": "Forecast · 8% churn / $80 paid CAC",
+          "columns": [
+            "Month",
+            "Modeled members",
+            "Ending MRR"
+          ],
+          "rows": [
+            [
+              "1",
+              "50.0",
+              "$4,363.54"
+            ],
+            [
+              "2",
+              "73.9",
+              "$6,763.38"
+            ],
+            [
+              "3",
+              "97.3",
+              "$8,862.83"
+            ],
+            [
+              "4",
+              "120.4",
+              "$10,944.47"
+            ],
+            [
+              "5",
+              "143.2",
+              "$12,978.14"
+            ],
+            [
+              "6",
+              "165.6",
+              "$14,967.74"
+            ]
+          ]
+        }
+      ],
+      "thumbnail": "media/skill-16/W01-R01-poster.jpg",
+      "tier": "Day 45",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video",
+        "Research & Ops"
+      ],
+      "status": "PASS WITH FINDINGS"
+    },
+    {
+      "id": "17",
+      "name": "Meta Andromeda Format Cloner",
+      "summary": "Three reference cards become a reusable format adapter and three distinct Solis hooks.",
+      "qa": "PASS · Live v2 validated the compiled adapter with zero findings. All three spoken hooks fit their allotted shots.",
+      "before": [
+        {
+          "type": "image",
+          "title": "Spray-on mirror film peels in heat",
+          "src": "media/skill-17/07-before-after-1080x1350.webp"
+        },
+        {
+          "type": "image",
+          "title": "See HydroGrip Micro-Bridge",
+          "src": "media/skill-17/08-native-note-1080x1350.webp"
+        },
+        {
+          "type": "image",
+          "title": "Upgrade to Solis Polarized",
+          "src": "media/skill-17/10-persona-card-1080x1350.webp"
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Reference analysis",
+          "body": "Three split-panel product cards, shot timings, and the Solis Brand Brain. Live Gemini analysis extracted the hook, proof, setup, reveal and CTA timing."
+        },
+        {
+          "type": "code",
+          "title": "Compile command",
+          "body": "format_cloner.py compile-adapter live-test-outputs/17-format-cloner/live-v2/format-blueprint.json --out live-test-outputs/17-format-cloner/live-v2/adapter"
+        }
+      ],
+      "output": [
+        {
+          "type": "table",
+          "title": "Andromeda diversity plan",
+          "columns": [
+            "Pocket",
+            "Identity",
+            "Lived moment"
+          ],
+          "rows": [
+            [
+              "h1",
+              "daily highway commuter",
+              "Grabbing sunglasses off a sun-baked dashboard at 3:00 PM on a July afternoon"
+            ],
+            [
+              "h2",
+              "humid morning runner and sideline parent",
+              "Hitting mile two of a sticky 7:15 AM run when glossy frames begin sliding down the nose"
+            ],
+            [
+              "h3",
+              "weekend lake angler and boat captain",
+              "Squinting across blinding noon water chop trying to read structure near the bank"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Zero truncated hooks",
+          "columns": [
+            "Hook",
+            "Spoken line",
+            "Voice / shot"
+          ],
+          "rows": [
+            [
+              "h1",
+              "Grabbing sunglasses off a sun-baked dashboard.",
+              "1.53s / 1.6s"
+            ],
+            [
+              "h2",
+              "Hitting mile two of a sticky run.",
+              "1.53s / 1.6s"
+            ],
+            [
+              "h3",
+              "Squinting across blinding noon water chop.",
+              "1.31s / 1.6s"
+            ]
+          ]
+        },
+        {
+          "type": "code",
+          "title": "Compiled format adapter",
+          "body": "{\n  \"andromeda\": {\n    \"diversity_rule\": \"A new ad is a new pocket only when the identity side or the lived moment changes. Hook wording alone, a music swap, or a caption swap is not diversity.\",\n    \"min_distinct_pairs\": 3,\n    \"novelty_axes\": [\n      \"identity_side\",\n      \"lived_moment\",\n      \"format_device\",\n      \"belief_shift\"\n    ],\n    \"observed_pairs\": [\n      {\n        \"identity\": \"daily driver\",\n        \"moment\": \"sunglasses left on a hot dashboard all afternoon\",\n        \"ref_id\": \"solis-h01-before-after\"\n      },\n      {\n        \"identity\": \"weekend runner\",\n        \"moment\": \"checking specs before buying a new pair\",\n        \"ref_id\": \"solis-h02-native-note\"\n      },\n      {\n        \"identity\": \"commuter on long drives\",\n        \"moment\": \"two-hour drive into low sun\",\n        \"ref_id\": \"solis-h09-persona-card\"\n      }\n    ]\n  },\n  \"audio\": {\n    \"sfx_optional\": [],\n    \"sfx_required\": [],\n    \"vo_rule\": \"Keep voiceover concise and paced to match the visual card reveals without rushing.\"\n  },\n  \"beats\": [\n    {\n      \"function\": \"Introduce the core problem or contrast clearly to grab attention.\",\n      \"id\": \"hook\",\n      \"order\": 1,\n      \"share_max\": 0.2571,\n      \"share_median\": 0.1778,\n      \"share_min\": 0.175,\n      \"shot_class\": \"A\"\n    },\n    {\n      \"function\": \"Present evidence, comparisons, or technical features supporting quality.\",\n      \"id\": \"proof\",\n      \"order\": 2,\n      \"share_max\": 0.525,\n      \"share_median\": 0.0,\n      \"share_min\": 0.0,\n      \"shot_class\": \"B\"\n    },\n    {\n      \"function\": \"Provide contextual details or supporting specifications.\",\n      \"id\": \"setup\",\n      \"order\": 3,\n      \"share_max\": 0.2889,\n      \"share_median\": 0.0,\n      \"share_min\": 0.0,\n      \"shot_class\": \"A\"\n    },\n    {\n      \"function\": \"Deliver the primary solution, benefit, or upgraded offering.\",\n      \"id\": \"reveal\",\n      \"order\": 4,\n      \"share_max\": 0.4,\n      \"share_median\": 0.3111,\n      \"share_min\": 0.0,\n      \"shot_class\": \"B\"\n    },\n    {\n      \"function\": \"Drive immediate user action with a clear call-to-action.\",\n      \"id\": \"cta\",\n      \"order\": 5,\n      \"share_max\": 0.3429,\n      \"share_median\": 0.3,\n      \"share_min\": 0.2222,\n      \"shot_class\": \"C\"\n    }\n  ],\n  \"cadence\": {\n    \"hook_readable_s\": {\n      \"max\": 1.8,\n      \"median\": 1.6,\n      \"min\": 1.4\n    },\n    \"shot_seconds\": {\n      \"max\": 4.2,\n      \"median\": 2.4,\n      \"min\": 1.4,\n      \"p25\": 1.85,\n      \"p75\": 2.75\n    },\n    \"shots_per_ad\": {\n      \"max\": 4,\n      \"median\": 3.0,\n      \"min\": 3\n    },\n    \"target_duration_s\": {\n      \"max\": 9.0,\n      \"median\": 8.0,\n      \"min\": 7.0\n    }\n  },\n  \"extraction_mode\": \"live\",\n  \"forbidden_cliches\": [\n    \"you wont believe\",\n    \"game changer\",\n    \"wait for it\",\n    \"link in bio\",\n    \"this changed everything\",\n    \"one weird trick\",\n    \"doctors hate\",\n    \"smash that\",\n    \"mind blown\",\n    \"blindingly obvious transitions\",\n    \"overly aggressive sales pitches\",\n    \"cluttered text layouts\"\n  ],\n  \"format_name\": \"Static Split-panel Product Card\",\n  \"format_slug\": \"static-split-panel-product-card\",\n  \"grouping_defaults\": {\n    \"breathe_wps\": 2.0,\n    \"fast_T_s\": 1.7,\n    \"flush_ratio\": 0.8,\n    \"incoming_flush_ratio\": 1.6,\n    \"line1_cap_s\": 6.5,\n    \"singing_wps\": 2.5,\n    \"standard_T_s\": 2.8,\n    \"wall_wps\": 2.8\n  },\n  \"meta_policy\": {\n    \"block_personal_attributes\": true,\n    \"block_sensational_claims\": true,\n    \"block_unsubstantiated_health\": true,\n    \"require_approved_claim_ids\": true\n  },\n  \"model\": {\n    \"name\": \"gemini-3.5-flash-lite\",\n    \"provider\": \"gemini\"\n  },\n  \"model_routing\": {\n    \"credits\": {\n      \"image_cr\": 4.0,\n      \"video_cr_per_s\": 2.0,\n      \"video_min_s\": 4.0,\n      \"video_presets_s\": [\n        4,\n        5,\n        8,\n        10\n      ],\n      \"voice_cr_per_1k_chars\": 2.0\n    },\n    \"motion\": {\n      \"default\": \"seedance-2.0-mini\",\n      \"fallbacks\": [\n        \"kling-3.0\"\n      ]\n    },\n    \"rate_basis\": \"ACL singing models note 2026-10-14 planning defaults (Nano Banana 2 ~4 cr/still, Seedance 2.0 Mini ~2 cr/s, 4s minimum). Confirm on the account before spend.\",\n    \"still\": {\n      \"default\": \"nanobanana-2\",\n      \"fallbacks\": [\n        \"gpt-image-2\",\n        \"seedream-4.5\"\n      ]\n    },\n    \"voice\": {\n      \"default\": \"elevenlabs-voice-design\"\n    }\n  },\n  \"schema_version\": \"1.0.0\",\n  \"shot_classes\": {\n    \"A\": {\n      \"motion\": \"One start frame. The action finishes inside the same composition.\",\n      \"name\": \"start-only self-resolving\",\n      \"needs_end_frame\": false\n    },\n    \"B\": {\n      \"motion\": \"A start frame and a different settled end frame. The change is complete in the last frame.\",\n      \"name\": \"start plus landed end\",\n      \"needs_end_frame\": true\n    },\n    \"C\": {\n      \"motion\": \"One held frame. Micro-motion only, so a label, face, or pack stays readable.\",\n      \"name\": \"held subtle\",\n      \"needs_end_frame\": false\n    }\n  },\n  \"source_ngrams\": {\n    \"n\": 6,\n    \"repeated_span_count\": 4,\n    \"shingle_count\": 102\n  },\n  \"source_ref_count\": 3,\n  \"source_ref_ids\": [\n    \"solis-h01-before-after\",\n    \"solis-h02-native-note\",\n    \"solis-h09-persona-card\"\n  ],\n  \"timing_template\": {\n    \"duration_s\": 8.0,\n    \"ref_id\": \"solis-h02-native-note\",\n    \"shots\": [\n      {\n        \"beat\": \"hook\",\n        \"end\": 1.4,\n        \"shot_class\": \"A\",\n        \"start\": 0.0\n      },\n      {\n        \"beat\": \"proof\",\n        \"end\": 5.6,\n        \"shot_class\": \"B\",\n        \"start\": 1.4\n      },\n      {\n        \"beat\": \"cta\",\n        \"end\": 8.0,\n        \"shot_class\": \"C\",\n        \"start\": 5.6\n      }\n    ]\n  },\n  \"visual_dna\": [\n    \"cream headline bar above colored panels\",\n    \"full-width dark cta bar at the bottom\",\n    \"stacked rounded text cards over a blurred product plate\"\n  ],\n  \"wps\": {\n    \"max\": 5.7778,\n    \"min\": 4.5,\n    \"target\": 4.5714\n  }\n}"
+        }
+      ],
+      "thumbnail": "media/skill-17/07-before-after-1080x1350.webp",
+      "tier": "Day 30",
+      "mediaType": "Data",
+      "categories": [
+        "Static & Visual",
+        "Research & Ops"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "18",
+      "name": "Direct Response Script Frameworks",
+      "summary": "A flawed PAS script goes through teardown, followed by 12 frameworks in default and Milton mode.",
+      "qa": "PASS · The v2 generator passed 12/12 frameworks in each mode. The eight available identity–moment pairs recur across the 12 scripts.",
+      "before": [
+        {
+          "type": "table",
+          "title": "Flawed PAS teardown",
+          "columns": [
+            "Finding",
+            "Severity",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "SELF_CONTRADICTION",
+              "fail",
+              "instant-speed claim in beat(s) [4] contradicts weeks-scale claim in beat(s) [5]"
+            ],
+            [
+              "BURIED_MECHANISM",
+              "warn",
+              "mechanism never named in spoken copy"
+            ],
+            [
+              "UNVERIFIED_PROOF",
+              "warn",
+              "unverified proof phrase 'Clinically proven' in beat 5"
+            ]
+          ]
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Framework brief",
+          "body": "Solis Polarized Shades · sales · 2.0–3.3 words per second. Four buyer identities across eight lived moments."
+        },
+        {
+          "type": "code",
+          "title": "HTML export · replay command",
+          "body": "python3 skills-pro/18-direct-response-script-frameworks/scripts/script_engine.py export-shoot-sheet live-test-outputs/18-dr-scripts/live-claude-sonnet-4.5/scripts.json --out shoot-sheet.html"
+        }
+      ],
+      "output": [
+        {
+          "type": "html",
+          "title": "Sonnet 4.5 shoot sheet",
+          "src": "media/skill-18/shoot-sheet.html"
+        },
+        {
+          "type": "table",
+          "title": "V2 framework QA",
+          "columns": [
+            "Framework",
+            "Default",
+            "Milton"
+          ],
+          "rows": [
+            [
+              "Bandwagon / Movement",
+              "PASS · 34.69s",
+              "PASS · 35.06s"
+            ],
+            [
+              "Industry Contrarian",
+              "PASS · 47.55s",
+              "PASS · 48.69s"
+            ],
+            [
+              "Listicle",
+              "PASS · 34.7s",
+              "PASS · 36.2s"
+            ],
+            [
+              "Founder Story",
+              "PASS · 44.51s",
+              "PASS · 44.13s"
+            ],
+            [
+              "X Without Y",
+              "PASS · 33.95s",
+              "PASS · 34.7s"
+            ],
+            [
+              "Organic / Native",
+              "PASS · 32.07s",
+              "PASS · 30.17s"
+            ],
+            [
+              "Problem-Agitate-Solve",
+              "PASS · 40.37s",
+              "PASS · 39.99s"
+            ],
+            [
+              "Deliberately Ugly",
+              "PASS · 27.92s",
+              "PASS · 27.16s"
+            ],
+            [
+              "Founder Answering Objections",
+              "PASS · 27.55s",
+              "PASS · 33.19s"
+            ],
+            [
+              "Us vs Them",
+              "PASS · 29.07s",
+              "PASS · 30.94s"
+            ],
+            [
+              "Triple G (Goal to Gap to Gains)",
+              "PASS · 30.56s",
+              "PASS · 30.56s"
+            ],
+            [
+              "Seasonal Curiosity Tease",
+              "PASS · 28.66s",
+              "PASS · 29.8s"
+            ]
+          ]
+        }
+      ],
+      "thumbnail": "media/skill-18/shoot-sheet-preview.jpg",
+      "tier": "Day 30",
+      "mediaType": "Interactive HTML",
+      "categories": [
+        "Funnels & HTML",
+        "Research & Ops"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "19",
+      "name": "AI Ad Sound & Retention Edit",
+      "summary": "The original captions become a Core Text caption pass with a 1.6× voice track and a seamless loop.",
+      "qa": "PASS · The loop seam scored 0.997901 SSIM against a 0.972747 threshold. Codec, equal halves and five-cycle checks passed.",
+      "before": [
+        {
+          "type": "image",
+          "title": "Original caption render",
+          "src": "media/skill-19/caption-frame.png"
+        }
+      ],
+      "input": [
+        {
+          "type": "text",
+          "title": "Voiceover script",
+          "body": "Five thirty, westbound. The sun hits your windshield like a flashbang.\nCheap spray-on lenses? They bubble on a hot dash, then peel.\nSolis seals the polarized film inside the lens.\nSticky nose pads. Zero bounce.\nTry them outside for ninety days. Free returns."
+        },
+        {
+          "type": "code",
+          "title": "Seven-layer mix",
+          "body": "python3.14 -B skills-pro/19-ai-ad-sound-and-retention-edit/scripts/sound_edit_finisher.py mix-layers --manifest layers.json --duration 12.6 --require-all-seven --preset idall --stems-dir stems --report layers-report.json --output ad-mix.wav"
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "Retention edit · Core Text captions",
+          "src": "media/skill-19/solis-retention-9x16.mp4",
+          "poster": "media/skill-19/caption-frame-v2.png"
+        },
+        {
+          "type": "audio",
+          "title": "ElevenLabs voice · 1.6×",
+          "src": "media/skill-19/vo-1.6x.mp3"
+        },
+        {
+          "type": "video",
+          "title": "Seamless loop · 5.93s",
+          "src": "media/skill-19/solis-loop.mp4",
+          "poster": "media/skill-19/solis-loop-poster.jpg"
+        },
+        {
+          "type": "image",
+          "title": "Core Text caption frame",
+          "src": "media/skill-19/caption-frame-v2.png"
+        },
+        {
+          "type": "compare",
+          "title": "Caption rendering comparison",
+          "beforeSrc": "media/skill-19/caption-frame.png",
+          "afterSrc": "media/skill-19/caption-frame-v2.png"
+        }
+      ],
+      "thumbnail": "media/skill-19/caption-frame-v2.png",
+      "tier": "Day 14",
+      "mediaType": "Audio + Video",
+      "categories": [
+        "Playable Video",
+        "Audio & Voice"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "20",
+      "name": "Programmatic Motion Video Ads",
+      "summary": "The kinetic test edit becomes a buyer-facing Solis film built around the product, price and two-pack offer.",
+      "qa": "PASS · The buyer-facing master decoded all 423 frames at 30 fps. Audio measures −14.5 LUFS. The audit found zero safe-zone violations and zero blank frames.",
+      "before": [
+        {
+          "type": "video",
+          "title": "Kinetic edit · v2",
+          "src": "media/skill-20/solis-kinetic-9x16.mp4",
+          "poster": "media/skill-20/solis-kinetic-9x16-poster.jpg"
+        }
+      ],
+      "input": [
+        {
+          "type": "table",
+          "title": "Solis buyer-facing brief",
+          "columns": [
+            "Scene",
+            "Headline",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "1",
+              "Hot car dashboards blister cheap polarized lenses.",
+              "hook_bank H-01"
+            ],
+            [
+              "2",
+              "The mirror film bubbled like blistered paint.",
+              "verbatim_quotes VQ-01 / E-007"
+            ],
+            [
+              "3",
+              "Survives hot gloveboxes.",
+              "brand.positioning.primary_promise"
+            ],
+            [
+              "4",
+              "$68, not $200 designer frames.",
+              "products price vs brand.positioning.statement anchor"
+            ],
+            [
+              "5",
+              "Two-Pack for $118, free shipping.",
+              "products solis-horizon-duo; scaling_intelligence offer pattern free_shipping_threshold"
+            ],
+            [
+              "6",
+              "\"Never touched the nose bridge once.\"",
+              "verbatim_quotes VQ-05 / E-002"
+            ],
+            [
+              "7",
+              "Shop Solis Horizon",
+              "brand.cta, products price and guarantee"
+            ]
+          ]
+        },
+        {
+          "type": "code",
+          "title": "Audit the master · replay command",
+          "body": "python3.14 -B skills-pro/20-programmatic-motion-video-ads/scripts/render_motion_ads.py audit-mp4 --mp4 live-test-outputs/20-motion-video/wrap-v3/solis-selling-hero-9x16.mp4 --storyboard live-test-outputs/20-motion-video/wrap-v3/storyboard-selling-hero-9x16.json --out solis-selling-hero-9x16-audit.json"
+        }
+      ],
+      "output": [
+        {
+          "type": "video",
+          "title": "Buyer-selling hero · 14.1s",
+          "src": "media/skill-20/solis-selling-hero-9x16.mp4",
+          "poster": "media/skill-20/preview-hero.png"
+        },
+        {
+          "type": "video",
+          "title": "Dopamine sprint · v2",
+          "src": "media/skill-20/solis-dopamine-9x16.mp4",
+          "poster": "media/skill-20/solis-dopamine-9x16-poster.jpg"
+        },
+        {
+          "type": "image",
+          "title": "Product frame",
+          "src": "media/skill-20/preview-hero.png"
+        }
+      ],
+      "thumbnail": "media/skill-20/preview-hero.png",
+      "tier": "Day 1",
+      "mediaType": "Video",
+      "categories": [
+        "Playable Video"
+      ],
+      "status": "PASS"
+    }
+  ]
+}
