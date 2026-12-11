@@ -166,20 +166,13 @@ function sourceBlock(item) {
     catch {const selection=getSelection(),range=document.createRange();range.selectNodeContents(el);selection.removeAllRanges();selection.addRange(range);copy.textContent='Selected · use Copy'}
   },'copy');return [el,copy];
 }
-// The archive contains short clips. Loading the whole clip keeps seeking reliable on
-// simple static hosts that do not implement HTTP range requests.
-async function loadPlayable(player,item) {
-  try {
-    const response=await fetch(item.src);
-    if (!response.ok) throw Error('Media request failed');
-    const blob=await response.blob();
-    if (!player.isConnected) return;
-    const reader=new FileReader();
-    reader.onload=()=>{ if (player.isConnected) player.src=reader.result; };
-    reader.readAsDataURL(blob);
-  } catch {
-    if (player.isConnected) player.replaceWith(node('p','','Could not load '+item.title+'. Reopen this stage to retry.'));
-  }
+function loadPlayable(player,item) {
+  player.src = item.src;
+  player.addEventListener('error', () => {
+    if (player.isConnected && player.getAttribute('src')) {
+      player.replaceWith(node('p','','Could not load '+item.title+'. Reopen this stage to retry.'));
+    }
+  }, {once: true});
 }
 function artifact(item) {
   const card=node('article','artifact');
