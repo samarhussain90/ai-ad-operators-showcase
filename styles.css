@@ -9,3 +9,4 @@ dialog{color:inherit;background:var(--bg);padding:0;border:1px solid #404a58;bor
 .artifact .comparison{--height:clamp(280px,48vh,490px);width:min(100%,calc(var(--height) * var(--ratio,1)));height:auto;aspect-ratio:var(--ratio,1);margin-inline:auto}.auth-ok{color:var(--mint);font-family:var(--mono)}.auth-ok:before{content:'●';font-size:9px;margin-right:8px}
 @media(min-width:761px){#artifacts.triple{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .meta .finding,.qa.finding strong{color:var(--gold)}.qa.finding{background:#241e17;border-color:#514231;color:#e0ceb7}.meta .fail,.qa.fail strong{color:#ffab9c}
+.lane-head{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;margin:10px 0 -4px;padding-top:6px;border-top:1px solid var(--line)}.lane-head:first-child{border-top:0;margin-top:0}.lane-head h3{font-size:17px;letter-spacing:-.4px;color:var(--gold)}

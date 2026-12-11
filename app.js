@@ -21,17 +21,17 @@ function picture(src, alt, lazy = false) {
 }
 const labels = {image:'Image',video:'Video',audio:'Audio',html:'Interactive HTML',compare:'Compare',text:'Report',table:'Data',code:'Source',flow:'DM flow'};
 const stages = ['before','input','output'];
-const categories = ['All 20','Playable Video','Static & Visual','Audio & Voice','Funnels & HTML','Research & Ops'];
+const categories = ['All 11','Research & Cloner Spine','Mastered AI Ad Studios','Funnels & Copy','Media Buying & Scaling'];
 const featureList = [
-  ['07','The Carpool Witness','Singing drama'],['04','The Blue Bobber','Stop-motion story'],
-  ['06','AI UGC creator','Creator video'],['20','Buyer-selling motion','Motion design'],
-  ['09','Solis funnel preview','Interactive funnel'],['15','Agency pitch deck','Interactive deck']
+  ['09','Evolve Vision V4 · 5 live pages','Funnel cloner'],['06','Triple-Ref TikTok UGC','AI UGC studio'],
+  ['07','Left on the Dock','Singing drama V4'],['18','Hooks That BANG','DR scripts'],
+  ['04','The Blue Bobber','Animated studio'],['13','3:2:2 Broad DCT + surf-scaling','Media buying']
 ];
 let skills = [], activeCategory = categories[0], currentSkill, stage, observers = [];
 const inspector = $('#inspector'), lightbox = $('#lightbox');
 const verdictClass = s => /fail/i.test(s.status) ? 'finding fail' : /finding|draft|dry run/i.test(s.status) ? 'finding' : 'pass';
 const byId = id => skills.find(skill => skill.id === id);
-const stageItems = (skill,key) => [...(skill.v3?.[key]||[]),...skill[key]];
+const stageItems = (skill,key) => skill[key];
 function comparison(item, hero = false) {
   const area = node('div','comparison');
   const after = picture(item.afterSrc,'After — '+item.title), before = picture(item.beforeSrc,'Before — '+item.title);
@@ -55,14 +55,14 @@ function comparison(item, hero = false) {
   return area;
 }
 function featured() {
-  const s = byId('02'), compare = s.output.find(x=>x.type==='compare' && /beach/i.test(x.title+' '+x.beforeSrc)) || s.output.find(x=>x.type==='compare');
+  const s = byId('02'), compare = s.output.find(x=>x.type==='compare' && /lifestyle/i.test(x.title)) || s.output.find(x=>x.type==='compare');
   const caption = node('div','hero-caption');
-  caption.append(node('span','micro','Skill 02  /  Static ad factory'),node('h3','','Zero-text carbon copy'),button('Open comparison  ↗',()=>openSkill(s,'output',compare),'hero-action'));
+  caption.append(node('span','micro','Skill 02  /  Static ad carbon-copy cloner'),node('h3','','Zero-text 1:1 carbon copy'),button('Open comparison  ↗',()=>openSkill(s,'output',compare),'hero-action'));
   $('#hero').append(comparison(compare,true),caption);
   for (const [id,title,kind] of featureList) {
     const skill = byId(id), card = button('',()=>openSkill(skill,'output'),'queue-card');
     const words = node('span');
-    words.append(node('span','queue-kicker','Skill '+id+'  /  '+kind),node('strong','',id==='09' && skill.v3?.output?.length?'Crawled funnel comparison':title));
+    words.append(node('span','queue-kicker','Skill '+id+'  /  '+kind),node('strong','',title));
     card.append(picture(skill.thumbnail,''),words,node('span','arrow','↗'));
     $('#queue').append(card);
   }
@@ -82,7 +82,14 @@ function filterLibrary() {
   const results = skills.filter(s => (!tier || s.tier===tier) && (activeCategory===categories[0] || s.categories.includes(activeCategory)) &&
     [s.id,s.name,s.summary,s.qa,s.tier,s.mediaType,...stages.flatMap(k=>stageItems(s,k).map(i=>i.title))].join(' ').toLowerCase().includes(search));
   $('#result-count').textContent = results.length+' of '+skills.length;
-  $('#grid').replaceChildren(...results.map(buildCard));
+  const lanes = activeCategory===categories[0] ? categories.slice(1) : [activeCategory];
+  $('#grid').replaceChildren(...lanes.flatMap(lane=>{
+    const inLane = results.filter(s=>s.lane===lane);
+    if (!inLane.length) return [];
+    const head = node('div','lane-head');
+    head.append(node('h3','',lane),node('span','feature-count',inLane.map(s=>s.id).join(' · ')));
+    return [head,...inLane.map(buildCard)];
+  }));
   if (!results.length) {
     const empty=node('div','empty','No matching skills. ');
     empty.append(button('Clear filters',()=>{ $('#search').value='';$('#tier').value='';selectCategory(categories[0]); },'copy'));
@@ -188,11 +195,11 @@ function showStage(k,focusItem) {
   pauseMedia();stage=k;
   for(const b of $('#stages').children)b.setAttribute('aria-pressed',b.value===k);
   let items=stageItems(currentSkill,k);
-  if(k==='output' && ['05','16','20'].includes(currentSkill.id)){
+  if(k==='output' && currentSkill.id==='05'){
     const references=currentSkill.before.filter(i=>i.type==='video').map(i=>({...i,title:'Before · '+i.title}));
     items=[items[0],...references,...items.slice(1)];
   }
-  $('#artifacts').classList.toggle('triple',k==='output' && ['05','20'].includes(currentSkill.id));
+  $('#artifacts').classList.toggle('triple',k==='output' && currentSkill.id==='05');
   $('#artifacts').replaceChildren(...items.map(artifact));
   $('.inspect-scroll').scrollTop=0;
   if(focusItem && items.indexOf(focusItem)>0)$('#artifacts').children[items.indexOf(focusItem)].scrollIntoView({block:'start',behavior:'instant'});
@@ -208,7 +215,7 @@ async function init() {
   skills=(await response.json()).skills;
   const all=skills.flatMap(s=>stages.flatMap(k=>stageItems(s,k)));
   const total=type=>new Set(all.filter(x=>x.type===type).map(x=>x.src)).size;
-  for(const [n,label] of [[skills.length,'Skills tested live'],[total('video'),'Playable MP4s'],[byId('02').output.filter(x=>x.type==='compare').length,'Static carbon copies'],[total('html'),'Interactive pages & decks']]){
+  for(const [n,label] of [[skills.length,'Lean core skills'],[total('video'),'Playable MP4s'],[byId('02').output.filter(x=>x.type==='compare').length,'Zero-text carbon copies'],[total('html'),'Live interactive pages']]){
     const stat=node('div','stat');stat.append(node('strong','',String(n).padStart(2,'0')),node('span','',label));$('#stats').append(stat);
   }
   stages.forEach((k,i)=>{const b=button((i+1)+'. '+k.toUpperCase(),()=>showStage(k));b.value=k;$('#stages').append(b)});
