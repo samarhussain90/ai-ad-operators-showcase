@@ -1,0 +1,233 @@
+{
+  "schema": "rea-handoff/skill-06-ugc-brief",
+  "schema_version": 1,
+  "target_skill": "06-ai-ugc-and-consistent-character-studio",
+  "project": "solis-dock-dock-flare",
+  "brand": "Solis",
+  "product": "Solis Polarized Shades",
+  "cta": "Explore Solis Polarized Shades",
+  "creator_archetype": {
+    "label": "mixed-delivery creator for People choosing everyday sunglasses for unhurried time outdoors; energy: Controlled and focused on the task, with a small lift when the zipper closes",
+    "age_band_hint": "Adult, specific age unverified.",
+    "framing": "Hands fill the inserts. The face appears waist-up, then in a wider counter view.",
+    "spontaneity": "mixed",
+    "energy_matches_tone": true,
+    "likeness_rule": "Build an original AI character. Never recreate the reference creator's face, voice, wardrobe, name or set."
+  },
+  "body_language_cues": {
+    "posture": "Upright at the counter, with a slight lean toward the tote on the close.",
+    "hand_gestures": [
+      "presses the lid with both thumbs",
+      "holds the jar upright",
+      "lowers the jar with an open hand",
+      "lifts the closed tote"
+    ],
+    "eye_line": "A short glance down at the plates, then back toward the tote. Inserts leave the face outside the frame.",
+    "facial_micro_expressions": "Lips compress after the plate touch, then a small closed-mouth smile follows the zipper.",
+    "camera_proximity": "Overhead insert, waist-up medium, tight profile, three-quarter close-up, then a wider counter view.",
+    "distance_evolution": "Distance opens from the insert to a medium shot, tightens for the mechanism, then widens for the ask.",
+    "head_movement": "One downward glance. No head shake and no sustained lens stare.",
+    "prop_interaction": "Thumbs work the lid, the jar is aligned and lowered, and the closed tote is turned toward the lens.",
+    "gesture_rule": "Open palms. No pointing at the camera, the viewer or on-screen text.",
+    "transfer_rule": "These are observations of the reference performance. Transfer the behavior, rhythm and distance changes, never the reference props, set or identity."
+  },
+  "vocal_delivery": {
+    "pace": "Fast question, then a conversational middle.",
+    "pace_variation": "The opening is quicker than the explanation. The close slows.",
+    "cadence_rhythm": "Short spoken beats with a pause before the mechanism line.",
+    "pauses_and_fillers": "A brief pause after the first explanation sentence. No filler words are transcribed.",
+    "tone_energy": "Rueful, then practical, then quiet.",
+    "energy_trajectory": "falling"
+  },
+  "spoken_script": [
+    {
+      "line_ref": "L01",
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "role": "hook",
+      "text": "That bright patch keeps stealing the view.",
+      "overlay": "One patch of water"
+    },
+    {
+      "line_ref": "L02",
+      "start_s": 3.0,
+      "end_s": 8.0,
+      "role": "context",
+      "text": "Here's the same stretch by the dock post.",
+      "overlay": "Keep your eye here"
+    },
+    {
+      "line_ref": "L03",
+      "start_s": 8.0,
+      "end_s": 13.0,
+      "role": "reframe",
+      "text": "The angle matters when glare bounces off water.",
+      "overlay": "Same angle. Same exposure."
+    },
+    {
+      "line_ref": "L04",
+      "start_s": 13.0,
+      "end_s": 19.0,
+      "role": "demo",
+      "text": "That's the reflection through a Solis polarized lens.",
+      "overlay": "Through the lens"
+    },
+    {
+      "line_ref": "L05",
+      "start_s": 19.0,
+      "end_s": 24.0,
+      "role": "cta",
+      "text": "Explore Solis Polarized Shades.",
+      "overlay": "Explore Solis Polarized Shades"
+    }
+  ],
+  "motion_briefs_4e": [
+    {
+      "shot_id": "S01",
+      "script_line_ref": "L01",
+      "E1_camera": "STATIC locked-off: Low shot, tight on water.",
+      "E2_subject_action": "@Creator (original AI character), open palms. A flare on the lake crosses a dark dock post reflection.",
+      "E3_audio_emotion": "\"That bright patch keeps stealing the view.\" Delivery: Rueful, then practical, then quiet. Wave lap over a clean open; stop the first lap under the cut.",
+      "E4_technical_lock": {
+        "model": "kling-3.0",
+        "mode": "Assets",
+        "estimated_range_s": [
+          3.0,
+          4.0
+        ],
+        "set_duration_s": 3.0,
+        "aspect": "9:16",
+        "resolution": "480p -> 720p"
+      },
+      "freeze": [
+        "identity",
+        "outfit",
+        "product geometry",
+        "product lettering stability"
+      ]
+    },
+    {
+      "shot_id": "S02",
+      "script_line_ref": "L02",
+      "E1_camera": "STATIC locked-off: Locked medium insert, no digital zoom.",
+      "E2_subject_action": "@Creator (original AI character), open palms. Point to the reflection beside the post.",
+      "E3_audio_emotion": "\"Here's the same stretch by the dock post.\" Delivery: Rueful, then practical, then quiet. Use waves and a quiet plucked note.",
+      "E4_technical_lock": {
+        "model": "kling-3.0",
+        "mode": "Assets",
+        "estimated_range_s": [
+          5.0,
+          6.0
+        ],
+        "set_duration_s": 5.0,
+        "aspect": "9:16",
+        "resolution": "480p -> 720p"
+      },
+      "freeze": [
+        "identity",
+        "outfit",
+        "product geometry",
+        "product lettering stability"
+      ]
+    },
+    {
+      "shot_id": "S03",
+      "script_line_ref": "L03",
+      "E1_camera": "STATIC locked-off: Side-profile medium close-up.",
+      "E2_subject_action": "@Creator (original AI character), open palms. Hold the pair beside the tripod setup.",
+      "E3_audio_emotion": "\"The angle matters when glare bounces off water.\" Delivery: Rueful, then practical, then quiet. Drop the pluck as the lens approaches.",
+      "E4_technical_lock": {
+        "model": "kling-3.0",
+        "mode": "Assets",
+        "estimated_range_s": [
+          5.0,
+          6.0
+        ],
+        "set_duration_s": 5.0,
+        "aspect": "9:16",
+        "resolution": "480p -> 720p"
+      },
+      "freeze": [
+        "identity",
+        "outfit",
+        "product geometry",
+        "product lettering stability"
+      ]
+    },
+    {
+      "shot_id": "S04",
+      "script_line_ref": "L04",
+      "E1_camera": "STATIC locked-off: Fixed close-up, exposure locked.",
+      "E2_subject_action": "@Creator (original AI character), open palms. Hold the actual lens over part of the same patch.",
+      "E3_audio_emotion": "\"That's the reflection through a Solis polarized lens.\" Delivery: Rueful, then practical, then quiet. Uncovered stereo water ambience under the voice.",
+      "E4_technical_lock": {
+        "model": "kling-3.0",
+        "mode": "Assets",
+        "estimated_range_s": [
+          6.0,
+          7.0
+        ],
+        "set_duration_s": 6.0,
+        "aspect": "9:16",
+        "resolution": "480p -> 720p"
+      },
+      "freeze": [
+        "identity",
+        "outfit",
+        "product geometry",
+        "product lettering stability"
+      ]
+    },
+    {
+      "shot_id": "S05",
+      "script_line_ref": "L05",
+      "E1_camera": "STATIC locked-off: Product close-up, slight high angle.",
+      "E2_subject_action": "@Creator (original AI character), open palms. Set the pair on a dock bench.",
+      "E3_audio_emotion": "\"Explore Solis Polarized Shades.\" Delivery: Rueful, then practical, then quiet. Single warm note resolves into water.",
+      "E4_technical_lock": {
+        "model": "kling-3.0",
+        "mode": "Assets",
+        "estimated_range_s": [
+          5.0,
+          6.0
+        ],
+        "set_duration_s": 5.0,
+        "aspect": "9:16",
+        "resolution": "480p -> 720p"
+      },
+      "freeze": [
+        "identity",
+        "outfit",
+        "product geometry",
+        "product lettering stability"
+      ]
+    }
+  ],
+  "camera_angle_plan": {
+    "angles": [
+      "front",
+      "high_look_up",
+      "low_look_down",
+      "three_quarter"
+    ],
+    "lines_per_take": "1-2",
+    "finish": "stitch, trim, manual zooms in editor"
+  },
+  "approved_claims_used": {
+    "polarized": {
+      "claim": "The lenses are polarized and can reduce the appearance of reflected glare at suitable angles.",
+      "evidence": "Fictional approved product specification. Any claimed visual effect requires original through-lens filming at fixed exposure and alignment."
+    }
+  },
+  "scaling_context": {
+    "winner_evidence": "creative_only_hypothesis",
+    "note": "No Skill 01 scaling_intelligence was supplied. Treat the reference as a hypothesis until longevity or variant data confirms it."
+  },
+  "provenance": {
+    "source_id": "0d3cf26388595cb57a98d21e872d5c516a24a879694068eadb75ef6d9cf13742",
+    "script_id": "dock",
+    "hook_id": "dock-flare",
+    "diversification_axis": "visual_format",
+    "brand": "Solis"
+  }
+}

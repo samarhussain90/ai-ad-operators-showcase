@@ -1,0 +1,244 @@
+{
+  "schema": "rea-handoff/skill-05-reel-brief",
+  "schema_version": 1,
+  "target_skill": "05-reel-video-production-pipeline",
+  "lane": "clone",
+  "project": "solis-dock-dock-flare",
+  "brand": "Solis",
+  "brand_terms": [
+    "Solis",
+    "Solis Polarized Shades"
+  ],
+  "target_duration_s": [
+    24,
+    24
+  ],
+  "hook_text": "One patch of water",
+  "end_card_text": "Explore Solis Polarized Shades",
+  "caption_position": "lower",
+  "emphasis_words": [
+    "stealing",
+    "stretch",
+    "glare",
+    "solis",
+    "polarized",
+    "shades"
+  ],
+  "title_box_hook": {
+    "text": "One patch of water",
+    "spoken": "That bright patch keeps stealing the view.",
+    "window_s": [
+      0,
+      3
+    ],
+    "placement": "upper third inside the 9:16 safe zone, editable text layer",
+    "hook_id": "dock-flare",
+    "alternates": [
+      {
+        "hook_id": "dock-test",
+        "text": "Watch the dock post",
+        "spoken": "I brought a lens to the lake.",
+        "bridge": "Match the lens held at frame edge to the wider setup."
+      },
+      {
+        "hook_id": "dock-spot",
+        "text": "Fixed viewpoint",
+        "spoken": "Pick one sparkle. Keep watching it.",
+        "bridge": "Use the dock post to orient the viewer in the wider setup."
+      }
+    ]
+  },
+  "pacing_cadence": {
+    "source_duration_s": 24,
+    "source_shot_count": 5,
+    "source_avg_shot_s": 4.8,
+    "source_words_per_second": [
+      3.0,
+      2.0,
+      2.2,
+      1.83,
+      1.6
+    ],
+    "source_median_wps": 2.0,
+    "clone_avg_shot_s": 4.8,
+    "clone_cuts_per_10s": 1.67,
+    "energy_curve": [
+      {
+        "shot_id": "s01",
+        "valence": -1,
+        "intensity": 2
+      },
+      {
+        "shot_id": "s02",
+        "valence": -1,
+        "intensity": 1
+      },
+      {
+        "shot_id": "s03",
+        "valence": 0,
+        "intensity": 1
+      },
+      {
+        "shot_id": "s04",
+        "valence": 2,
+        "intensity": 2
+      },
+      {
+        "shot_id": "s05",
+        "valence": 2,
+        "intensity": 1
+      }
+    ],
+    "audio_arc": "A dry failure sound opens the spot. A quiet rhythm carries the explanation and recedes around the proof sound."
+  },
+  "cut_timestamps": {
+    "clone_s": [
+      3.0,
+      8.0,
+      13.0,
+      19.0
+    ],
+    "source_s": [
+      3.0,
+      8.0,
+      13.0,
+      19.0
+    ],
+    "source_scaled_to_clone_s": [
+      3.0,
+      8.0,
+      13.0,
+      19.0
+    ]
+  },
+  "caption_beats": [
+    {
+      "beat": 1,
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "role": "hook",
+      "caption": "One patch of water",
+      "spoken": "That bright patch keeps stealing the view.",
+      "words": 7,
+      "target_wps": 2.33,
+      "emphasis_words": [
+        "stealing"
+      ]
+    },
+    {
+      "beat": 2,
+      "start_s": 3.0,
+      "end_s": 8.0,
+      "role": "context",
+      "caption": "Keep your eye here",
+      "spoken": "Here's the same stretch by the dock post.",
+      "words": 8,
+      "target_wps": 1.6,
+      "emphasis_words": [
+        "stretch"
+      ]
+    },
+    {
+      "beat": 3,
+      "start_s": 8.0,
+      "end_s": 13.0,
+      "role": "reframe",
+      "caption": "Same angle. Same exposure.",
+      "spoken": "The angle matters when glare bounces off water.",
+      "words": 8,
+      "target_wps": 1.6,
+      "emphasis_words": [
+        "glare"
+      ]
+    },
+    {
+      "beat": 4,
+      "start_s": 13.0,
+      "end_s": 19.0,
+      "role": "demo",
+      "caption": "Through the lens",
+      "spoken": "That's the reflection through a Solis polarized lens.",
+      "words": 8,
+      "target_wps": 1.33,
+      "emphasis_words": [
+        "solis",
+        "polarized"
+      ]
+    },
+    {
+      "beat": 5,
+      "start_s": 19.0,
+      "end_s": 24.0,
+      "role": "cta",
+      "caption": "Explore Solis Polarized Shades",
+      "spoken": "Explore Solis Polarized Shades.",
+      "words": 4,
+      "target_wps": 0.8,
+      "emphasis_words": [
+        "solis",
+        "polarized",
+        "shades"
+      ]
+    }
+  ],
+  "shot_list": [
+    {
+      "start_s": 0,
+      "end_s": 3,
+      "role": "hook",
+      "visual": "A flare on the lake crosses a dark dock post reflection.",
+      "camera": "Low shot, tight on water.",
+      "audio_direction": "Wave lap over a clean open; stop the first lap under the cut."
+    },
+    {
+      "start_s": 3,
+      "end_s": 8,
+      "role": "context",
+      "visual": "Point to the reflection beside the post.",
+      "camera": "Locked medium insert, no digital zoom.",
+      "audio_direction": "Use waves and a quiet plucked note."
+    },
+    {
+      "start_s": 8,
+      "end_s": 13,
+      "role": "reframe",
+      "visual": "Hold the pair beside the tripod setup.",
+      "camera": "Side-profile medium close-up.",
+      "audio_direction": "Drop the pluck as the lens approaches."
+    },
+    {
+      "start_s": 13,
+      "end_s": 19,
+      "role": "demo",
+      "visual": "Hold the actual lens over part of the same patch.",
+      "camera": "Fixed close-up, exposure locked.",
+      "audio_direction": "Uncovered stereo water ambience under the voice."
+    },
+    {
+      "start_s": 19,
+      "end_s": 24,
+      "role": "cta",
+      "visual": "Set the pair on a dock bench.",
+      "camera": "Product close-up, slight high angle.",
+      "audio_direction": "Single warm note resolves into water."
+    }
+  ],
+  "hook_variants_to_cut": 3,
+  "approved_claims_used": {
+    "polarized": {
+      "claim": "The lenses are polarized and can reduce the appearance of reflected glare at suitable angles.",
+      "evidence": "Fictional approved product specification. Any claimed visual effect requires original through-lens filming at fixed exposure and alignment."
+    }
+  },
+  "scaling_context": {
+    "winner_evidence": "creative_only_hypothesis",
+    "note": "No Skill 01 scaling_intelligence was supplied. Treat the reference as a hypothesis until longevity or variant data confirms it."
+  },
+  "provenance": {
+    "source_id": "0d3cf26388595cb57a98d21e872d5c516a24a879694068eadb75ef6d9cf13742",
+    "script_id": "dock",
+    "hook_id": "dock-flare",
+    "diversification_axis": "visual_format",
+    "brand": "Solis"
+  }
+}

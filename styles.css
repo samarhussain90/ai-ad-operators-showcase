@@ -10,3 +10,14 @@ dialog{color:inherit;background:var(--bg);padding:0;border:1px solid #404a58;bor
 @media(min-width:761px){#artifacts.triple{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .meta .finding,.qa.finding strong{color:var(--gold)}.qa.finding{background:#241e17;border-color:#514231;color:#e0ceb7}.meta .fail,.qa.fail strong{color:#ffab9c}
 .lane-head{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;margin:10px 0 -4px;padding-top:6px;border-top:1px solid var(--line)}.lane-head:first-child{border-top:0;margin-top:0}.lane-head h3{font-size:17px;letter-spacing:-.4px;color:var(--gold)}
+
+.hero.proofs,.hero{height:auto;min-height:clamp(380px,34vw,470px);background:var(--panel);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:10px}.hero:after{display:none}.queue{height:clamp(380px,34vw,470px)}
+.proof-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.proof-head .micro{color:#ffd397}.proof-head h3{font-size:clamp(18px,1.7vw,24px);letter-spacing:-.7px}
+.proof-grid{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:0}
+.proof-tile{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#0f131b;padding:0;min-height:0;transition:border-color .15s}.proof-tile:hover{border-color:var(--gold)}
+.proof-pair{position:relative;flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3px;min-height:120px}.proof-half{position:relative;overflow:hidden;background:#1a2029}.proof-half img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.proof-tag{position:absolute;top:7px;left:7px;font:600 9px/1 var(--mono);letter-spacing:1px;text-transform:uppercase;background:#101214db;color:#f6f3ee;padding:5px 7px;border-radius:4px}.proof-half+.proof-half .proof-tag{background:var(--gold);color:#21180d}
+.proof-arrow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#fff;color:#21180d;display:grid;place-items:center;font-weight:800;box-shadow:0 2px 10px #0008}
+.proof-words{padding:8px 10px 9px}.proof-words strong{display:block;font-size:14px;letter-spacing:-.3px;margin-top:3px}
+@media(max-width:760px){.hero{min-height:0}.proof-grid{grid-template-columns:1fr}.proof-pair{min-height:170px}.queue{height:auto}}
+.artifact .comparison .original{object-fit:cover}

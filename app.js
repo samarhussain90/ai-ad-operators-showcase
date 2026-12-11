@@ -23,9 +23,16 @@ const labels = {image:'Image',video:'Video',audio:'Audio',html:'Interactive HTML
 const stages = ['before','input','output'];
 const categories = ['All 11','Research & Cloner Spine','Mastered AI Ad Studios','Funnels & Copy','Media Buying & Scaling'];
 const featureList = [
-  ['09','Evolve Vision V4 · 5 live pages','Funnel cloner'],['06','Triple-Ref TikTok UGC','AI UGC studio'],
-  ['07','Left on the Dock','Singing drama V4'],['18','Hooks That BANG','DR scripts'],
-  ['04','The Blue Bobber','Animated studio'],['13','3:2:2 Broad DCT + surf-scaling','Media buying']
+  ['09','Shady Rays PDP → Solis clone','Funnel cloner'],['06','MAGI-2 1080p · lip-sync 9/10','AI UGC studio'],
+  ['05','14.7 s → 8.7 s retention cut','Reel finisher'],['08','Packshot → 2 campaign heroes','Photoshoot studio'],
+  ['04','Melted shades vs Solis','Talking objects'],['07','Left on the Dock · Suno master','Singing drama V4'],
+  ['18','Hooks That BANG','DR scripts'],['13','3:2:2 Broad DCT + Champions','Media buying']
+];
+const heroProofs = [
+  ['09','Live funnel clone','Carepod PDP → Solis PDP','media/skill-09/proof/carepod-before.jpg','media/skill-09/proof/carepod-after.jpg','50% 0%'],
+  ['06','MAGI-2 1080p triple-ref UGC','TikTok motion → original creator · lip-sync 9/10','media/skill-06/before-frame0.png','media/skill-06/after-poster.png','50% 30%'],
+  ['02','Zero-text static clone','Shady Rays ad → Solis carbon copy','media/skill-02/spy-shady-rays-5.jpg','media/skill-02/carbon-2-shady5-lifestyle-pure.png','50% 35%'],
+  ['04','Talking Objects MP4','Packshot → melted shades vs Solis','media/skill-04/before-keyframe.jpg','media/skill-04/after-poster.png','50% 40%']
 ];
 let skills = [], activeCategory = categories[0], currentSkill, stage, observers = [];
 const inspector = $('#inspector'), lightbox = $('#lightbox');
@@ -55,10 +62,26 @@ function comparison(item, hero = false) {
   return area;
 }
 function featured() {
-  const s = byId('02'), compare = s.output.find(x=>x.type==='compare' && /lifestyle/i.test(x.title)) || s.output.find(x=>x.type==='compare');
-  const caption = node('div','hero-caption');
-  caption.append(node('span','micro','Skill 02  /  Static ad carbon-copy cloner'),node('h3','','Zero-text 1:1 carbon copy'),button('Open comparison  ↗',()=>openSkill(s,'output',compare),'hero-action'));
-  $('#hero').append(comparison(compare,true),caption);
+  const head = node('div','proof-head');
+  head.append(node('span','micro','Before → After  /  real live runs'),node('h3','','Four proofs, one product'));
+  const grid = node('div','proof-grid');
+  for (const [id,kind,title,before,after,pos] of heroProofs) {
+    const skill = byId(id), tile = button('',()=>openSkill(skill,'output'),'proof-tile');
+    tile.setAttribute('aria-label','Open Skill '+id+' — '+title);
+    const pair = node('span','proof-pair');
+    for (const [src,label] of [[before,'Before'],[after,'After']]) {
+      const half = node('span','proof-half'), img = picture(src,label+' — '+title);
+      img.style.objectPosition = pos;
+      half.append(img,node('span','proof-tag',label));
+      pair.append(half);
+    }
+    pair.append(node('span','proof-arrow','→'));
+    const words = node('span','proof-words');
+    words.append(node('span','queue-kicker','Skill '+id+'  /  '+kind),node('strong','',title));
+    tile.append(pair,words);
+    grid.append(tile);
+  }
+  $('#hero').append(head,grid);
   for (const [id,title,kind] of featureList) {
     const skill = byId(id), card = button('',()=>openSkill(skill,'output'),'queue-card');
     const words = node('span');
@@ -215,7 +238,7 @@ async function init() {
   skills=(await response.json()).skills;
   const all=skills.flatMap(s=>stages.flatMap(k=>stageItems(s,k)));
   const total=type=>new Set(all.filter(x=>x.type===type).map(x=>x.src)).size;
-  for(const [n,label] of [[skills.length,'Lean core skills'],[total('video'),'Playable MP4s'],[byId('02').output.filter(x=>x.type==='compare').length,'Zero-text carbon copies'],[total('html'),'Live interactive pages']]){
+  for(const [n,label] of [[skills.length,'Lean core skills'],[total('video'),'Playable MP4s'],[all.filter(x=>x.type==='compare').length,'Before → After proofs'],[total('html'),'Live interactive pages']]){
     const stat=node('div','stat');stat.append(node('strong','',String(n).padStart(2,'0')),node('span','',label));$('#stats').append(stat);
   }
   stages.forEach((k,i)=>{const b=button((i+1)+'. '+k.toUpperCase(),()=>showStage(k));b.value=k;$('#stages').append(b)});

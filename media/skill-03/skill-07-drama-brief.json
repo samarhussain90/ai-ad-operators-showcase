@@ -1,0 +1,82 @@
+{
+  "schema": "rea-handoff/skill-07-drama-brief",
+  "schema_version": 1,
+  "target_skill": "07-animation-drama-studio-pipeline",
+  "project": "solis-dock-dock-flare",
+  "brand_name": "Solis",
+  "product_name": "Solis Polarized Shades",
+  "product_short_name": "Solis Polarized",
+  "offer": "Product discovery only.",
+  "cta": "Explore Solis Polarized Shades",
+  "product_facts": [
+    "The lenses are polarized and can reduce the appearance of reflected glare at suitable angles.",
+    "A hard case is included."
+  ],
+  "allowed_claims": [
+    "The lenses are polarized and can reduce the appearance of reflected glare at suitable angles.",
+    "A hard case is included."
+  ],
+  "forbidden_claims": [
+    "glare free",
+    "blocks all glare",
+    "safer driving",
+    "UV protection"
+  ],
+  "audience_notes": "People choosing everyday sunglasses for unhurried time outdoors.",
+  "target_avatar": "People choosing everyday sunglasses for unhurried time outdoors.",
+  "buyer_outcome": "Choose lenses by looking at reflections in an everyday setting. Show the actual pair and its storage case.",
+  "awareness_stage": "solution_aware",
+  "hook_door": "pattern_callout",
+  "music_genre": "auto",
+  "format_mode": "short_75s",
+  "style_preset": "feature_3d_drama",
+  "pace": "standard",
+  "language": "en",
+  "rea_drama_angle": {
+    "seven_beat_story": "Open on the visible incident. Use sacrifice, rock bottom, the messenger, the new ritual, the glow-up and the final pass-it-on payoff to resolve it.",
+    "emotional_wound": {
+      "public_moment": "A flare on the lake crosses a dark dock post reflection.",
+      "spoken_trigger": "That bright patch keeps stealing the view.",
+      "felt_as": "visible embarrassment",
+      "source_valence_floor": -1,
+      "source_intensity_peak": 2
+    },
+    "contrast": {
+      "default_belief_to_break": "Judge the lenses by watching one bright patch of reflected sunlight. Lens darkness alone gives an incomplete test.",
+      "turn": "Record a continuous locked view of one patch of water. Rotate the real Solis lens through the frame at fixed exposure. Use the actual result.",
+      "payoff_image": "Hold the actual lens over part of the same patch."
+    },
+    "timing_fractions": {
+      "turn_at": 0.542,
+      "loop_opens_at": 0.0,
+      "loop_resolves_at": 0.542
+    },
+    "emotional_arc_reference": "Quick irritation softens into recognition, then turns into satisfaction and a quiet invitation.",
+    "valence_curve": [
+      -1,
+      -1,
+      0,
+      2,
+      2
+    ],
+    "reimagine_rule": "Write an original singing or story drama: new characters, world, lyrics and melody. Carry over only the wound, contrast and turn timing of the winner. Keep source wording, creators, products and settings out."
+  },
+  "handoff_warnings": [],
+  "approved_claims_used": {
+    "polarized": {
+      "claim": "The lenses are polarized and can reduce the appearance of reflected glare at suitable angles.",
+      "evidence": "Fictional approved product specification. Any claimed visual effect requires original through-lens filming at fixed exposure and alignment."
+    }
+  },
+  "scaling_context": {
+    "winner_evidence": "creative_only_hypothesis",
+    "note": "No Skill 01 scaling_intelligence was supplied. Treat the reference as a hypothesis until longevity or variant data confirms it."
+  },
+  "provenance": {
+    "source_id": "0d3cf26388595cb57a98d21e872d5c516a24a879694068eadb75ef6d9cf13742",
+    "script_id": "dock",
+    "hook_id": "dock-flare",
+    "diversification_axis": "visual_format",
+    "brand": "Solis"
+  }
+}

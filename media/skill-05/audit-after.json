@@ -1,0 +1,59 @@
+{
+  "input": "after-retention-finished.mp4",
+  "checks": [
+    {
+      "name": "video-stream",
+      "pass": true,
+      "detail": "h264",
+      "status": "pass"
+    },
+    {
+      "name": "audio-stream",
+      "pass": true,
+      "detail": "aac",
+      "status": "pass"
+    },
+    {
+      "name": "duration",
+      "pass": true,
+      "detail": "8.667s vs 8.667s (tol 0.35s)",
+      "status": "pass"
+    },
+    {
+      "name": "resolution",
+      "pass": true,
+      "detail": "1080x1920 vs 1080x1920",
+      "status": "pass"
+    },
+    {
+      "name": "audio-sample-rate",
+      "pass": true,
+      "detail": "48000 Hz",
+      "status": "pass"
+    },
+    {
+      "name": "loudness",
+      "pass": true,
+      "detail": "-13.72 LUFS vs -14.0 (tol 2.0)",
+      "status": "pass"
+    },
+    {
+      "name": "true-peak",
+      "pass": true,
+      "detail": "-1.24 dBTP vs -1.0 (+0.5 meas. margin)",
+      "status": "pass"
+    },
+    {
+      "name": "silence-gaps",
+      "pass": true,
+      "detail": "max gap 0.00s vs 1.2s (0 found)",
+      "status": "pass"
+    }
+  ],
+  "loudness": {
+    "input_i": -13.72,
+    "input_tp": -1.24,
+    "input_lra": 0.8
+  },
+  "max_silence_gap": 0.0
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "rea-handoff/pack",
+  "schema_version": 1,
+  "pipeline": "REA (Reverse Engineer Anything) Video Pipeline",
+  "stages": [
+    "spy: pick a scaling winner (Skill 01 scaling_intelligence or Ad Library longevity)",
+    "extract-frames + extract-angle-stills: 4-6 distinct angle stills and a contact sheet",
+    "transcribe: word-timed source speech",
+    "analyze-structure: buyer desire, awareness, hook pairing and frame-backed shot map",
+    "generate-clones: 3 original scripts and 9 three-second hooks behind local and Meta gates",
+    "rea-clone-pack: production briefs for Skills 05, 06 and 07"
+  ],
+  "source_id": "0d3cf26388595cb57a98d21e872d5c516a24a879694068eadb75ef6d9cf13742",
+  "script_id": "dock",
+  "hook_id": "dock-flare",
+  "diversification_axis": "visual_format",
+  "brand": "Solis",
+  "gate_status": "clear",
+  "scaling": {
+    "winner_evidence": "creative_only_hypothesis",
+    "note": "No Skill 01 scaling_intelligence was supplied. Treat the reference as a hypothesis until longevity or variant data confirms it."
+  },
+  "scaling_ranked": [],
+  "files": {
+    "skill05": {
+      "path": "skill-05-reel-brief.json",
+      "sha256": "d9cf1f61eb347f92a9bd49af5a0427d0cdeaeb0e42fe8a3cad5741dfdda1f0fa"
+    },
+    "skill06": {
+      "path": "skill-06-ugc-brief.json",
+      "sha256": "3357490ac850d50f8293e34dda473fd026ce61ed1ad2df34e01fdb3d53b743cf"
+    },
+    "skill07": {
+      "path": "skill-07-drama-brief.json",
+      "sha256": "63342d84fe9112c4a243509f891c60bd46d8352ce0fac6cfdb91bb20f5d53ff9"
+    }
+  },
+  "next_commands": {
+    "skill05": "Use skill-05-reel-brief.json as the clone-lane brief (title box, cut grid, caption beats).",
+    "skill06": "Use skill-06-ugc-brief.json to review cast, script and motion notes.",
+    "skill07": "Feed skill-07-drama-brief.json as brief.json; the drama angle seeds the wound research."
+  }
+}
